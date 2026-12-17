@@ -1,0 +1,13 @@
+{
+  "items": 50,
+  "pass2_supported": {
+    "partly": 17,
+    "yes": 9,
+    "no": 24
+  },
+  "pass2_checker_status_justified": 14,
+  "pass1_checker_status_justified": 15,
+  "agreement_supported": 45,
+  "agreement_right_status": 46,
+  "rows_with_any_disagreement": 9
+}
