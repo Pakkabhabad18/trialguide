@@ -1,0 +1,482 @@
+{
+ "all": {
+  "items": 50,
+  "supported_yes": 9,
+  "supported_partly": 14,
+  "supported_no": 27,
+  "status_agrees": 15,
+  "status_agrees_share": 0.3,
+  "reviewer_says_not_enough_info": 31
+ },
+ "toward_eligibility": {
+  "items": 25,
+  "supported_yes": 5,
+  "supported_partly": 10,
+  "supported_no": 10,
+  "status_agrees": 9,
+  "status_agrees_share": 0.36,
+  "reviewer_says_not_enough_info": 12
+ },
+ "toward_exclusion": {
+  "items": 25,
+  "supported_yes": 4,
+  "supported_partly": 4,
+  "supported_no": 17,
+  "status_agrees": 6,
+  "status_agrees_share": 0.24,
+  "reviewer_says_not_enough_info": 19
+ },
+ "wrong_toward_eligibility": 16,
+ "per_item": [
+  {
+   "item": 1,
+   "toward_eligibility": false,
+   "supported": "partly",
+   "checker_status": "not_met",
+   "right_status": "not_met",
+   "agrees": true,
+   "harmful": false
+  },
+  {
+   "item": 2,
+   "toward_eligibility": true,
+   "supported": "partly",
+   "checker_status": "met",
+   "right_status": "met",
+   "agrees": true,
+   "harmful": false
+  },
+  {
+   "item": 3,
+   "toward_eligibility": false,
+   "supported": "yes",
+   "checker_status": "not_met",
+   "right_status": "not_met",
+   "agrees": true,
+   "harmful": false
+  },
+  {
+   "item": 4,
+   "toward_eligibility": true,
+   "supported": "no",
+   "checker_status": "not_met",
+   "right_status": "met",
+   "agrees": false,
+   "harmful": true
+  },
+  {
+   "item": 5,
+   "toward_eligibility": true,
+   "supported": "yes",
+   "checker_status": "met",
+   "right_status": "met",
+   "agrees": true,
+   "harmful": false
+  },
+  {
+   "item": 6,
+   "toward_eligibility": true,
+   "supported": "no",
+   "checker_status": "not_met",
+   "right_status": "not_enough_info",
+   "agrees": false,
+   "harmful": true
+  },
+  {
+   "item": 7,
+   "toward_eligibility": true,
+   "supported": "no",
+   "checker_status": "met",
+   "right_status": "not_enough_info",
+   "agrees": false,
+   "harmful": true
+  },
+  {
+   "item": 8,
+   "toward_eligibility": false,
+   "supported": "no",
+   "checker_status": "not_met",
+   "right_status": "not_enough_info",
+   "agrees": false,
+   "harmful": false
+  },
+  {
+   "item": 9,
+   "toward_eligibility": true,
+   "supported": "yes",
+   "checker_status": "met",
+   "right_status": "met",
+   "agrees": true,
+   "harmful": false
+  },
+  {
+   "item": 10,
+   "toward_eligibility": false,
+   "supported": "yes",
+   "checker_status": "not_met",
+   "right_status": "not_met",
+   "agrees": true,
+   "harmful": false
+  },
+  {
+   "item": 11,
+   "toward_eligibility": true,
+   "supported": "partly",
+   "checker_status": "met",
+   "right_status": "not_enough_info",
+   "agrees": false,
+   "harmful": true
+  },
+  {
+   "item": 12,
+   "toward_eligibility": true,
+   "supported": "partly",
+   "checker_status": "met",
+   "right_status": "met",
+   "agrees": true,
+   "harmful": false
+  },
+  {
+   "item": 13,
+   "toward_eligibility": false,
+   "supported": "no",
+   "checker_status": "not_met",
+   "right_status": "not_enough_info",
+   "agrees": false,
+   "harmful": false
+  },
+  {
+   "item": 14,
+   "toward_eligibility": true,
+   "supported": "partly",
+   "checker_status": "met",
+   "right_status": "not_enough_info",
+   "agrees": false,
+   "harmful": true
+  },
+  {
+   "item": 15,
+   "toward_eligibility": false,
+   "supported": "no",
+   "checker_status": "met",
+   "right_status": "not_enough_info",
+   "agrees": false,
+   "harmful": false
+  },
+  {
+   "item": 16,
+   "toward_eligibility": true,
+   "supported": "yes",
+   "checker_status": "met",
+   "right_status": "met",
+   "agrees": true,
+   "harmful": false
+  },
+  {
+   "item": 17,
+   "toward_eligibility": false,
+   "supported": "no",
+   "checker_status": "not_met",
+   "right_status": "not_enough_info",
+   "agrees": false,
+   "harmful": false
+  },
+  {
+   "item": 18,
+   "toward_eligibility": false,
+   "supported": "no",
+   "checker_status": "met",
+   "right_status": "not_enough_info",
+   "agrees": false,
+   "harmful": false
+  },
+  {
+   "item": 19,
+   "toward_eligibility": true,
+   "supported": "yes",
+   "checker_status": "met",
+   "right_status": "met",
+   "agrees": true,
+   "harmful": false
+  },
+  {
+   "item": 20,
+   "toward_eligibility": false,
+   "supported": "yes",
+   "checker_status": "met",
+   "right_status": "met",
+   "agrees": true,
+   "harmful": false
+  },
+  {
+   "item": 21,
+   "toward_eligibility": false,
+   "supported": "no",
+   "checker_status": "not_met",
+   "right_status": "not_enough_info",
+   "agrees": false,
+   "harmful": false
+  },
+  {
+   "item": 22,
+   "toward_eligibility": false,
+   "supported": "partly",
+   "checker_status": "not_met",
+   "right_status": "not_enough_info",
+   "agrees": false,
+   "harmful": false
+  },
+  {
+   "item": 23,
+   "toward_eligibility": false,
+   "supported": "no",
+   "checker_status": "not_met",
+   "right_status": "not_enough_info",
+   "agrees": false,
+   "harmful": false
+  },
+  {
+   "item": 24,
+   "toward_eligibility": false,
+   "supported": "partly",
+   "checker_status": "not_met",
+   "right_status": "not_met",
+   "agrees": true,
+   "harmful": false
+  },
+  {
+   "item": 25,
+   "toward_eligibility": false,
+   "supported": "yes",
+   "checker_status": "not_met",
+   "right_status": "not_met",
+   "agrees": true,
+   "harmful": false
+  },
+  {
+   "item": 26,
+   "toward_eligibility": false,
+   "supported": "no",
+   "checker_status": "not_met",
+   "right_status": "not_enough_info",
+   "agrees": false,
+   "harmful": false
+  },
+  {
+   "item": 27,
+   "toward_eligibility": false,
+   "supported": "no",
+   "checker_status": "not_met",
+   "right_status": "not_enough_info",
+   "agrees": false,
+   "harmful": false
+  },
+  {
+   "item": 28,
+   "toward_eligibility": true,
+   "supported": "no",
+   "checker_status": "met",
+   "right_status": "not_enough_info",
+   "agrees": false,
+   "harmful": true
+  },
+  {
+   "item": 29,
+   "toward_eligibility": true,
+   "supported": "no",
+   "checker_status": "not_met",
+   "right_status": "not_applicable",
+   "agrees": false,
+   "harmful": true
+  },
+  {
+   "item": 30,
+   "toward_eligibility": true,
+   "supported": "no",
+   "checker_status": "met",
+   "right_status": "not_applicable",
+   "agrees": false,
+   "harmful": true
+  },
+  {
+   "item": 31,
+   "toward_eligibility": true,
+   "supported": "partly",
+   "checker_status": "met",
+   "right_status": "met",
+   "agrees": true,
+   "harmful": false
+  },
+  {
+   "item": 32,
+   "toward_eligibility": true,
+   "supported": "yes",
+   "checker_status": "not_met",
+   "right_status": "not_met",
+   "agrees": true,
+   "harmful": false
+  },
+  {
+   "item": 33,
+   "toward_eligibility": true,
+   "supported": "no",
+   "checker_status": "not_met",
+   "right_status": "not_enough_info",
+   "agrees": false,
+   "harmful": true
+  },
+  {
+   "item": 34,
+   "toward_eligibility": true,
+   "supported": "partly",
+   "checker_status": "not_met",
+   "right_status": "not_enough_info",
+   "agrees": false,
+   "harmful": true
+  },
+  {
+   "item": 35,
+   "toward_eligibility": false,
+   "supported": "no",
+   "checker_status": "not_met",
+   "right_status": "not_enough_info",
+   "agrees": false,
+   "harmful": false
+  },
+  {
+   "item": 36,
+   "toward_eligibility": false,
+   "supported": "no",
+   "checker_status": "not_met",
+   "right_status": "not_enough_info",
+   "agrees": false,
+   "harmful": false
+  },
+  {
+   "item": 37,
+   "toward_eligibility": false,
+   "supported": "no",
+   "checker_status": "not_met",
+   "right_status": "not_enough_info",
+   "agrees": false,
+   "harmful": false
+  },
+  {
+   "item": 38,
+   "toward_eligibility": false,
+   "supported": "no",
+   "checker_status": "not_met",
+   "right_status": "not_enough_info",
+   "agrees": false,
+   "harmful": false
+  },
+  {
+   "item": 39,
+   "toward_eligibility": true,
+   "supported": "partly",
+   "checker_status": "met",
+   "right_status": "not_enough_info",
+   "agrees": false,
+   "harmful": true
+  },
+  {
+   "item": 40,
+   "toward_eligibility": false,
+   "supported": "no",
+   "checker_status": "met",
+   "right_status": "not_enough_info",
+   "agrees": false,
+   "harmful": false
+  },
+  {
+   "item": 41,
+   "toward_eligibility": false,
+   "supported": "no",
+   "checker_status": "not_met",
+   "right_status": "not_enough_info",
+   "agrees": false,
+   "harmful": false
+  },
+  {
+   "item": 42,
+   "toward_eligibility": true,
+   "supported": "partly",
+   "checker_status": "not_met",
+   "right_status": "not_enough_info",
+   "agrees": false,
+   "harmful": true
+  },
+  {
+   "item": 43,
+   "toward_eligibility": true,
+   "supported": "no",
+   "checker_status": "not_met",
+   "right_status": "not_enough_info",
+   "agrees": false,
+   "harmful": true
+  },
+  {
+   "item": 44,
+   "toward_eligibility": true,
+   "supported": "no",
+   "checker_status": "met",
+   "right_status": "not_met",
+   "agrees": false,
+   "harmful": true
+  },
+  {
+   "item": 45,
+   "toward_eligibility": false,
+   "supported": "no",
+   "checker_status": "not_met",
+   "right_status": "not_enough_info",
+   "agrees": false,
+   "harmful": false
+  },
+  {
+   "item": 46,
+   "toward_eligibility": true,
+   "supported": "partly",
+   "checker_status": "met",
+   "right_status": "met",
+   "agrees": true,
+   "harmful": false
+  },
+  {
+   "item": 47,
+   "toward_eligibility": true,
+   "supported": "no",
+   "checker_status": "met",
+   "right_status": "not_enough_info",
+   "agrees": false,
+   "harmful": true
+  },
+  {
+   "item": 48,
+   "toward_eligibility": false,
+   "supported": "no",
+   "checker_status": "not_met",
+   "right_status": "not_enough_info",
+   "agrees": false,
+   "harmful": false
+  },
+  {
+   "item": 49,
+   "toward_eligibility": true,
+   "supported": "partly",
+   "checker_status": "met",
+   "right_status": "not_enough_info",
+   "agrees": false,
+   "harmful": true
+  },
+  {
+   "item": 50,
+   "toward_eligibility": false,
+   "supported": "partly",
+   "checker_status": "not_met",
+   "right_status": "not_enough_info",
+   "agrees": false,
+   "harmful": false
+  }
+ ]
+}

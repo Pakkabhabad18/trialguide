@@ -1,0 +1,502 @@
+[
+ {
+  "item": 1,
+  "patient_id": "sigir-201430",
+  "trial_id": "NCT00762086",
+  "rule_id": "inc_2",
+  "kind": "inclusion",
+  "status": "not_met",
+  "confidence": 0.7140854940791762,
+  "toward_eligibility": false
+ },
+ {
+  "item": 2,
+  "patient_id": "trec-202212",
+  "trial_id": "NCT03670576",
+  "rule_id": "inc_3",
+  "kind": "inclusion",
+  "status": "met",
+  "confidence": 0.9770226476651187,
+  "toward_eligibility": true
+ },
+ {
+  "item": 3,
+  "patient_id": "trec-202123",
+  "trial_id": "NCT03141814",
+  "rule_id": "inc_8",
+  "kind": "inclusion",
+  "status": "not_met",
+  "confidence": 0.9998765144116571,
+  "toward_eligibility": false
+ },
+ {
+  "item": 4,
+  "patient_id": "trec-202145",
+  "trial_id": "NCT01356485",
+  "rule_id": "exc_2",
+  "kind": "exclusion",
+  "status": "not_met",
+  "confidence": 0.9920501462111906,
+  "toward_eligibility": true
+ },
+ {
+  "item": 5,
+  "patient_id": "trec-202126",
+  "trial_id": "NCT01492790",
+  "rule_id": "inc_2",
+  "kind": "inclusion",
+  "status": "met",
+  "confidence": 0.9999833109787883,
+  "toward_eligibility": true
+ },
+ {
+  "item": 6,
+  "patient_id": "sigir-201430",
+  "trial_id": "NCT00762086",
+  "rule_id": "exc_6",
+  "kind": "exclusion",
+  "status": "not_met",
+  "confidence": 0.8956492650155427,
+  "toward_eligibility": true
+ },
+ {
+  "item": 7,
+  "patient_id": "trec-202155",
+  "trial_id": "NCT03866590",
+  "rule_id": "inc_10",
+  "kind": "inclusion",
+  "status": "met",
+  "confidence": 0.9999833109787883,
+  "toward_eligibility": true
+ },
+ {
+  "item": 8,
+  "patient_id": "sigir-201424",
+  "trial_id": "NCT01412684",
+  "rule_id": "inc_2",
+  "kind": "inclusion",
+  "status": "not_met",
+  "confidence": 0.998340504258477,
+  "toward_eligibility": false
+ },
+ {
+  "item": 9,
+  "patient_id": "trec-20219",
+  "trial_id": "NCT00552045",
+  "rule_id": "inc_1",
+  "kind": "inclusion",
+  "status": "met",
+  "confidence": 0.9999228775396172,
+  "toward_eligibility": true
+ },
+ {
+  "item": 10,
+  "patient_id": "sigir-201513",
+  "trial_id": "NCT00104000",
+  "rule_id": "inc_0",
+  "kind": "inclusion",
+  "status": "not_met",
+  "confidence": 0.9394244820332555,
+  "toward_eligibility": false
+ },
+ {
+  "item": 11,
+  "patient_id": "trec-202226",
+  "trial_id": "NCT03499990",
+  "rule_id": "inc_0",
+  "kind": "inclusion",
+  "status": "met",
+  "confidence": 0.9999645960934689,
+  "toward_eligibility": true
+ },
+ {
+  "item": 12,
+  "patient_id": "trec-202111",
+  "trial_id": "NCT00537095",
+  "rule_id": "inc_0",
+  "kind": "inclusion",
+  "status": "met",
+  "confidence": 0.9995694822610254,
+  "toward_eligibility": true
+ },
+ {
+  "item": 13,
+  "patient_id": "sigir-201514",
+  "trial_id": "NCT01055431",
+  "rule_id": "inc_9",
+  "kind": "inclusion",
+  "status": "not_met",
+  "confidence": 0.9237733727429819,
+  "toward_eligibility": false
+ },
+ {
+  "item": 14,
+  "patient_id": "sigir-201513",
+  "trial_id": "NCT00001220",
+  "rule_id": "inc_1",
+  "kind": "inclusion",
+  "status": "met",
+  "confidence": 0.9994471746722718,
+  "toward_eligibility": true
+ },
+ {
+  "item": 15,
+  "patient_id": "trec-202139",
+  "trial_id": "NCT03055481",
+  "rule_id": "exc_1",
+  "kind": "exclusion",
+  "status": "met",
+  "confidence": 0.9241418055144026,
+  "toward_eligibility": false
+ },
+ {
+  "item": 16,
+  "patient_id": "trec-202146",
+  "trial_id": "NCT04043390",
+  "rule_id": "inc_0",
+  "kind": "inclusion",
+  "status": "met",
+  "confidence": 0.9999417100552707,
+  "toward_eligibility": true
+ },
+ {
+  "item": 17,
+  "patient_id": "sigir-20155",
+  "trial_id": "NCT02218580",
+  "rule_id": "inc_5",
+  "kind": "inclusion",
+  "status": "not_met",
+  "confidence": 0.7706449468780764,
+  "toward_eligibility": false
+ },
+ {
+  "item": 18,
+  "patient_id": "trec-202226",
+  "trial_id": "NCT04322435",
+  "rule_id": "exc_3",
+  "kind": "exclusion",
+  "status": "met",
+  "confidence": 0.9992903742048809,
+  "toward_eligibility": false
+ },
+ {
+  "item": 19,
+  "patient_id": "trec-20219",
+  "trial_id": "NCT01850498",
+  "rule_id": "inc_4",
+  "kind": "inclusion",
+  "status": "met",
+  "confidence": 0.9999952316511552,
+  "toward_eligibility": true
+ },
+ {
+  "item": 20,
+  "patient_id": "sigir-201410",
+  "trial_id": "NCT01121510",
+  "rule_id": "exc_24",
+  "kind": "exclusion",
+  "status": "met",
+  "confidence": 0.9706877714009485,
+  "toward_eligibility": false
+ },
+ {
+  "item": 21,
+  "patient_id": "trec-202145",
+  "trial_id": "NCT00495638",
+  "rule_id": "inc_0",
+  "kind": "inclusion",
+  "status": "not_met",
+  "confidence": 0.9236496077951014,
+  "toward_eligibility": false
+ },
+ {
+  "item": 22,
+  "patient_id": "trec-202249",
+  "trial_id": "NCT00005571",
+  "rule_id": "inc_18",
+  "kind": "inclusion",
+  "status": "not_met",
+  "confidence": 0.9769044248511255,
+  "toward_eligibility": false
+ },
+ {
+  "item": 23,
+  "patient_id": "trec-202139",
+  "trial_id": "NCT04099602",
+  "rule_id": "inc_8",
+  "kind": "inclusion",
+  "status": "not_met",
+  "confidence": 0.7306530814201746,
+  "toward_eligibility": false
+ },
+ {
+  "item": 24,
+  "patient_id": "trec-20219",
+  "trial_id": "NCT04553354",
+  "rule_id": "inc_0",
+  "kind": "inclusion",
+  "status": "not_met",
+  "confidence": 0.9217079390214975,
+  "toward_eligibility": false
+ },
+ {
+  "item": 25,
+  "patient_id": "sigir-201514",
+  "trial_id": "NCT01181154",
+  "rule_id": "inc_1",
+  "kind": "inclusion",
+  "status": "not_met",
+  "confidence": 0.9999947548186582,
+  "toward_eligibility": false
+ },
+ {
+  "item": 26,
+  "patient_id": "trec-202211",
+  "trial_id": "NCT04819958",
+  "rule_id": "inc_1",
+  "kind": "inclusion",
+  "status": "not_met",
+  "confidence": 0.48418927202204926,
+  "toward_eligibility": false
+ },
+ {
+  "item": 27,
+  "patient_id": "trec-20226",
+  "trial_id": "NCT02825095",
+  "rule_id": "inc_2",
+  "kind": "inclusion",
+  "status": "not_met",
+  "confidence": 0.880462832260638,
+  "toward_eligibility": false
+ },
+ {
+  "item": 28,
+  "patient_id": "trec-202249",
+  "trial_id": "NCT03918356",
+  "rule_id": "inc_7",
+  "kind": "inclusion",
+  "status": "met",
+  "confidence": 0.9241418055144026,
+  "toward_eligibility": true
+ },
+ {
+  "item": 29,
+  "patient_id": "trec-202249",
+  "trial_id": "NCT02234388",
+  "rule_id": "exc_0",
+  "kind": "exclusion",
+  "status": "not_met",
+  "confidence": 0.9751323903194734,
+  "toward_eligibility": true
+ },
+ {
+  "item": 30,
+  "patient_id": "trec-202249",
+  "trial_id": "NCT01315938",
+  "rule_id": "inc_9",
+  "kind": "inclusion",
+  "status": "met",
+  "confidence": 0.9933071486460123,
+  "toward_eligibility": true
+ },
+ {
+  "item": 31,
+  "patient_id": "sigir-201524",
+  "trial_id": "NCT02559310",
+  "rule_id": "inc_2",
+  "kind": "inclusion",
+  "status": "met",
+  "confidence": 0.8175744308728488,
+  "toward_eligibility": true
+ },
+ {
+  "item": 32,
+  "patient_id": "trec-202249",
+  "trial_id": "NCT03293615",
+  "rule_id": "exc_4",
+  "kind": "exclusion",
+  "status": "not_met",
+  "confidence": 0.9943604704631964,
+  "toward_eligibility": true
+ },
+ {
+  "item": 33,
+  "patient_id": "sigir-201519",
+  "trial_id": "NCT00683722",
+  "rule_id": "exc_6",
+  "kind": "exclusion",
+  "status": "not_met",
+  "confidence": 0.9937556704592032,
+  "toward_eligibility": true
+ },
+ {
+  "item": 34,
+  "patient_id": "sigir-201521",
+  "trial_id": "NCT01959048",
+  "rule_id": "exc_5",
+  "kind": "exclusion",
+  "status": "not_met",
+  "confidence": 0.9862098302857483,
+  "toward_eligibility": true
+ },
+ {
+  "item": 35,
+  "patient_id": "trec-20216",
+  "trial_id": "NCT04679324",
+  "rule_id": "inc_1",
+  "kind": "inclusion",
+  "status": "not_met",
+  "confidence": 0.6744965189691629,
+  "toward_eligibility": false
+ },
+ {
+  "item": 36,
+  "patient_id": "trec-202221",
+  "trial_id": "NCT04293484",
+  "rule_id": "inc_5",
+  "kind": "inclusion",
+  "status": "not_met",
+  "confidence": 0.7661567403254643,
+  "toward_eligibility": false
+ },
+ {
+  "item": 37,
+  "patient_id": "trec-202162",
+  "trial_id": "NCT02759653",
+  "rule_id": "inc_0",
+  "kind": "inclusion",
+  "status": "not_met",
+  "confidence": 0.9983530540321269,
+  "toward_eligibility": false
+ },
+ {
+  "item": 38,
+  "patient_id": "trec-202222",
+  "trial_id": "NCT01253629",
+  "rule_id": "inc_0",
+  "kind": "inclusion",
+  "status": "not_met",
+  "confidence": 0.6037486882751408,
+  "toward_eligibility": false
+ },
+ {
+  "item": 39,
+  "patient_id": "sigir-201417",
+  "trial_id": "NCT00630513",
+  "rule_id": "inc_0",
+  "kind": "inclusion",
+  "status": "met",
+  "confidence": 0.9995694822610254,
+  "toward_eligibility": true
+ },
+ {
+  "item": 40,
+  "patient_id": "trec-202155",
+  "trial_id": "NCT03957720",
+  "rule_id": "exc_3",
+  "kind": "exclusion",
+  "status": "met",
+  "confidence": 0.9859363803758086,
+  "toward_eligibility": false
+ },
+ {
+  "item": 41,
+  "patient_id": "trec-202173",
+  "trial_id": "NCT03266913",
+  "rule_id": "inc_2",
+  "kind": "inclusion",
+  "status": "not_met",
+  "confidence": 0.9206642117054263,
+  "toward_eligibility": false
+ },
+ {
+  "item": 42,
+  "patient_id": "trec-202129",
+  "trial_id": "NCT02999386",
+  "rule_id": "exc_2",
+  "kind": "exclusion",
+  "status": "not_met",
+  "confidence": 0.9968250768393357,
+  "toward_eligibility": true
+ },
+ {
+  "item": 43,
+  "patient_id": "trec-202123",
+  "trial_id": "NCT01026532",
+  "rule_id": "exc_1",
+  "kind": "exclusion",
+  "status": "not_met",
+  "confidence": 0.8517084657629732,
+  "toward_eligibility": true
+ },
+ {
+  "item": 44,
+  "patient_id": "trec-202144",
+  "trial_id": "NCT04509310",
+  "rule_id": "inc_3",
+  "kind": "inclusion",
+  "status": "met",
+  "confidence": 0.9992889456983832,
+  "toward_eligibility": true
+ },
+ {
+  "item": 45,
+  "patient_id": "trec-202156",
+  "trial_id": "NCT01029275",
+  "rule_id": "inc_3",
+  "kind": "inclusion",
+  "status": "not_met",
+  "confidence": 0.7282646405936236,
+  "toward_eligibility": false
+ },
+ {
+  "item": 46,
+  "patient_id": "trec-202226",
+  "trial_id": "NCT00442390",
+  "rule_id": "inc_0",
+  "kind": "inclusion",
+  "status": "met",
+  "confidence": 0.999998927117538,
+  "toward_eligibility": true
+ },
+ {
+  "item": 47,
+  "patient_id": "trec-202139",
+  "trial_id": "NCT03055481",
+  "rule_id": "inc_0",
+  "kind": "inclusion",
+  "status": "met",
+  "confidence": 0.999876633606226,
+  "toward_eligibility": true
+ },
+ {
+  "item": 48,
+  "patient_id": "trec-20218",
+  "trial_id": "NCT02029443",
+  "rule_id": "inc_16",
+  "kind": "inclusion",
+  "status": "not_met",
+  "confidence": 0.9620483832727819,
+  "toward_eligibility": false
+ },
+ {
+  "item": 49,
+  "patient_id": "trec-202145",
+  "trial_id": "NCT03150433",
+  "rule_id": "inc_4",
+  "kind": "inclusion",
+  "status": "met",
+  "confidence": 0.8807970468833343,
+  "toward_eligibility": true
+ },
+ {
+  "item": 50,
+  "patient_id": "sigir-201410",
+  "trial_id": "NCT00471289",
+  "rule_id": "inc_8",
+  "kind": "inclusion",
+  "status": "not_met",
+  "confidence": 0.9901765039507876,
+  "toward_eligibility": false
+ }
+]

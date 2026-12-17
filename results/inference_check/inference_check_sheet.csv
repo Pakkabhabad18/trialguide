@@ -1,0 +1,311 @@
+item,patient_id,trial_id,rule_kind,rule,checker_status,checker_explanation,cited_sentences,visible_note,supported,right_status,comment
+1,sigir-201430,NCT00762086,inclusion,Subject with stable (>3 month) PAD Fontaine Stage II.,not_met,"The patient's symptoms have gradually increased over the past 3 months, which suggests instability rather than stability of PAD Fontaine Stage II.",1. The symptoms have gradually increased over the past 3 months.,"0. A 72-year-old man complains of increasing calf pain when walking uphill.
+1. The symptoms have gradually increased over the past 3 months.
+4. His is currently taking isosorbide dinitrate, hydrochlorothiazide, and aspirin.
+6. There is a right carotid bruit.
+7. His lower extremities are slightly cool to the touch and have diminished pulses at the dorsalis pedis.",partly,not_met,Symptoms increasing over 3 months argue against 'stable'; the PAD stage itself is not stated.
+2,trec-202212,NCT03670576,inclusion,"An MDT diagnosis of fibrotic interstitial lung disease (reticulation, traction +/- honeycombing)",met,"The note states that the specimen of the lungs revealed pulmonary fibrosis with characteristics consistent with asbestos bodies, which is a known cause of fibrotic interstitial lung disease. This supports the inference that the patient has fibrotic interstitial lung disease.","8. The specimen of the lungs reveled  pulmonary fibrosis that is most predominant in the lower lobes, characterized  by the presence of asbestos bodies (golden-brown beaded rods with translucent centers).","0. A 47-year-old man comes to the office for routine checkup.
+2. Other medical conditions include hypertension and osteoarthritis.
+4. He used to be a construction worker.
+5. On examination, there are decreased breath sounds and percussive dullness at the base of both lungs.
+8. The specimen of the lungs reveled  pulmonary fibrosis that is most predominant in the lower lobes, characterized  by the presence of asbestos bodies (golden-brown beaded rods with translucent centers).",partly,met,"Pathology shows pulmonary fibrosis (asbestosis), a fibrotic ILD; an MDT diagnosis is not stated."
+3,trec-202123,NCT03141814,inclusion,"No use of asthma medications such as inhaled or oral corticosteroids, β2-agonists or anticholinergic in the last 3 years.",not_met,"The patient has used oral corticosteroids in the past week and currently uses an inhaled corticosteroid (ICS) and a β2-agonist (salmeterol), which are both asthma medications. This indicates use of asthma medications within the last 3 years.","2. He doubled his oral corticosteroids in the past week. | 10. He currently uses inhaled corticosteroid (ICS) and fluticasone 500 mcg/salmeterol 50 mcg, one puff twice daily.","0. A 39-year-old man came to the clinic with cough and shortness of breath that was not relieved by  his inhaler.
+2. He doubled his oral corticosteroids in the past week.
+4. The symptoms become more bothersome within 1-2 hours of starting work every day and worsen throughout the work week.
+5. His symptoms improve within 1-2 hours outside the workplace.
+8. He doesn't smoke or use illicit drugs.
+9. His family history is significant for asthma in his father and sister.
+10. He currently uses inhaled corticosteroid (ICS) and fluticasone 500 mcg/salmeterol 50 mcg, one puff twice daily.",yes,not_met,He uses inhaled and oral corticosteroids now.
+4,trec-202145,NCT01356485,exclusion,"Urgent care facility, hospital treatment or admission for treatment of a painful VOC within the previous 2 months",not_met,"The patient was sent to the emergency department for treatment of severe pain, which implies hospital treatment for a painful VOC within the previous 2 months.",4. His PCP sent him to the emergency department to receive intra venous pain modulators.,"1. The patient had severe pain in his lower back that radiated to both thighs scored 9 out of 10.
+3. He also had the same symptoms in past two weeks treated with oxycodone which was not beneficial to his pain.
+4. His PCP sent him to the emergency department to receive intra venous pain modulators.
+6. No splenomegaly was detected in the physical exam.
+8. He won't smoke or uses any illicit drugs.
+9. The lab study is as bellow:
+Hgb: 8 g/dl
+WBC: 10000 /mm3
+Plt: 300000 /ml
+MCV: 106 fL
+Hemoglobine electrophoresis: 91% HbS 6%HbF 3%HbA2
+AST: 22 U/L
+ALT: 43 U/L
+Alk P: 53 U/L
+Ferritin: 1200 ng/ml",no,met,"Sent to the emergency department for IV pain treatment with sickle cell disease (HbS 91%): that is urgent care for a painful crisis, so the exclusion applies."
+5,trec-202126,NCT01492790,inclusion,Age ≥ 16 years,met,"The patient is menopausal, which implies she is at least 16 years old.","5. She has 2 children, and she is menopausal.","2. The pain is worsening after eating fatty food.
+4. Her past medical history is remarkable for hypercholesterolemia and two C/sections.
+5. She has 2 children, and she is menopausal.
+6. She doesn't smoke, drink alcohol, or use illicit drugs.
+7. She is mildly febrile.
+8. Her BP is 150/85, HR 115, RR 15, T 38.2, SpO2 98% on RA.
+10. Bowel sounds are normal.
+11. Laboratory analysis is remarkable for elevated ESR and leukocytosis with a left shift.
+13. The largest gallstone is 0.7cm.",yes,met,Two children and menopausal: clearly over 16.
+6,sigir-201430,NCT00762086,exclusion,Mild-Severe congestive heart failure,not_met,"The patient is taking isosorbide dinitrate, which is a medication used to treat angina and heart failure, but there is no direct mention of congestive heart failure. However, the presence of isosorbide dinitrate may suggest a cardiac condition, but it does not confirm the presence of mild-severe congestive heart failure. Therefore, the exclusion rule is not met based on the available evidence.","4. His is currently taking isosorbide dinitrate, hydrochlorothiazide, and aspirin.","0. A 72-year-old man complains of increasing calf pain when walking uphill.
+1. The symptoms have gradually increased over the past 3 months.
+4. His is currently taking isosorbide dinitrate, hydrochlorothiazide, and aspirin.
+6. There is a right carotid bruit.
+7. His lower extremities are slightly cool to the touch and have diminished pulses at the dorsalis pedis.",no,not_enough_info,A medication list does not show the absence of heart failure; nitrate and diuretic use could even point the other way.
+7,trec-202155,NCT03866590,inclusion,The participant is clinically diagnosed with PK deficiency,met,"The patient has a low serum caeruloplasmin and raised urine copper excretion, which are consistent with Wilson's disease, a form of PK deficiency.","6. His laboratory study was significant for a low serum caeruloplasmin (0.05 g/l), and a raised 24 hour urine copper excretion (120 μg/24 h).","2. Later the tremor became continuous and extended to both hands and legs and even at rest.
+3. The Kayser-Fleischer' ring was detected in the ophthalmologic exam.
+4. The physical exam revealed jaundice, hepatosplenomegaly and hypotonia of the upper limbs.
+5. He had a constant smile on his face, however, he has aggressive behavior according to his parents' explanation.
+6. His laboratory study was significant for a low serum caeruloplasmin (0.05 g/l), and a raised 24 hour urine copper excretion (120 μg/24 h).",no,not_enough_info,"The cited labs show Wilson disease (low caeruloplasmin, high urine copper), not pyruvate kinase deficiency."
+8,sigir-201424,NCT01412684,inclusion,No evidence of local invasion into surrounding organs,not_met,The patient has evidence of local invasion into surrounding organs due to spleen rupture and intraperitoneal hemorrhage.,"1. Family member says the patient fell off his bike a week earlier and suffered blunt trauma to the left hemi-abdomen, and he has had mild abdominal pain since that day. | 5. Emergency ultrasound and CT scan of the abdomen reveal extended intraperitoneal hemorrhage due to spleen rupture.","1. Family member says the patient fell off his bike a week earlier and suffered blunt trauma to the left hemi-abdomen, and he has had mild abdominal pain since that day.
+3. BP: 60/30 mmHg, HR: 140/min.
+4. The patient is pale, the physical examination of the abdomen revealed muscle contraction and resistance.
+5. Emergency ultrasound and CT scan of the abdomen reveal extended intraperitoneal hemorrhage due to spleen rupture.",no,not_enough_info,"The rule is about tumour invasion; the note describes trauma and a ruptured spleen, which says nothing about it."
+9,trec-20219,NCT00552045,inclusion,"Clear diagnosis of epilepsy, i.e., a lifetime history of two or more unprovoked seizures.",met,The patient has a clear diagnosis of epilepsy based on the history of two or more unprovoked seizures and the clinical assessment of focal epilepsy with secondary generalization.,"1. Per outside medical patient was felt to have focal epilepsy with secondary generalization, likely due to anoxic brain injury at birth, and probably related to the atrophic changes seen on MRI, particularly in the left temporal lobe.","0. 41 year old man with history of severe intellectual disability, CHF, epilepsy presenting with facial twitching on the right and generalized shaking in at his NH which required 20 mg valium to cease seizure activity.
+1. Per outside medical patient was felt to have focal epilepsy with secondary generalization, likely due to anoxic brain injury at birth, and probably related to the atrophic changes seen on MRI, particularly in the left temporal lobe.
+4. He was maintained on Dilantin and phenobarbital.
+6. He was recently tapered off Dilantin, and it was felt that perhaps this medication was necessary to maintain him seizure free.
+7. The patient had no further events during the hospital course and was back at his baseline at the time of discharge.
+8. Full EEG reports are pending at the time of dictation.",yes,met,"Epilepsy is stated, with repeated seizures."
+10,sigir-201513,NCT00104000,inclusion,"The Healthy volunteers will be without cardiac, pulmonary, neurological, otolaryngological, psychiatric or speech, swallowing and hearing problems as determined by medical history and examination by a physician.",not_met,"The patient exhibits signs of neurological and possibly respiratory compromise, such as a muffled 'hot potato' voice and drooling, which suggest potential swallowing or speech issues. These findings imply the presence of a disqualifying condition for inclusion.","1. He is toxic-appearing, and leans forward while sitting on his mother's lap. | 2. He is drooling and speaks with a muffled ""hot potato"" voice.","1. He is toxic-appearing, and leans forward while sitting on his mother's lap.
+2. He is drooling and speaks with a muffled ""hot potato"" voice.
+3. The parents deny the possibility of foreign body ingestion or trauma, and they report that they are delaying some of his vaccines.",yes,not_met,Drooling and a muffled voice are speech and swallowing problems; he is not a healthy volunteer.
+11,trec-202226,NCT03499990,inclusion,"Chronic primary or secondary adrenal insufficiency; hormone replacement therapy with glucocorticoids (hydrocortisone, cortisone acetat, prednisone or prednisolone)",met,"The patient's symptoms and the lack of response to ACTH suggest chronic adrenal insufficiency, which meets the inclusion rule.","0. A 33-year-old woman comes to clinic complaining of progressive fatigue, decreased appetite, and 11-lb weight loss in the past 2 months. | 3. Physical examination shows a generalized increase in pigmentation of the skin.","0. A 33-year-old woman comes to clinic complaining of progressive fatigue, decreased appetite, and 11-lb weight loss in the past 2 months.
+2. She has no other medical conditions and does not use tobacco, alcohol, or illicit drugs.
+3. Physical examination shows a generalized increase in pigmentation of the skin.
+4. Measurement of serum cortisol before and after administration of exogenous adrenocorticotropic hormone (ACTH) shows no difference in the levels.",partly,not_enough_info,"Primary adrenal insufficiency is well supported (sentence 4, not cited), but glucocorticoid replacement is not stated."
+12,trec-202111,NCT00537095,inclusion,"Previously confirmed histological diagnosis of locally advanced or metastatic papillary or follicular thyroid carcinoma, without anaplastic component. Tumor sample available for centralized exploratory analysis.",met,"The patient has metastatic papillary thyroid cancer, which meets the inclusion rule's requirement of a previously confirmed histological diagnosis of locally advanced or metastatic papillary or follicular thyroid carcinoma. The note does not mention anaplastic component, so it is assumed to be absent.","0. A 75 yo M w/ metastatic papillary thyroid cancer s/p XRT 19 sessions who presented with 2 days of worsening dysphagia for solids, poor oral intake, weight loss 20 pounds over last several weeks and some lethargy.","0. A 75 yo M w/ metastatic papillary thyroid cancer s/p XRT 19 sessions who presented with 2 days of worsening dysphagia for solids, poor oral intake, weight loss 20 pounds over last several weeks and some lethargy.",partly,met,Metastatic papillary thyroid cancer is stated; histological confirmation and sample availability are not.
+13,sigir-201514,NCT01055431,inclusion,No allergies,not_met,"The patient describes difficulty swallowing, which may be related to an allergic reaction or other hypersensitivity, suggesting the presence of an allergy.",5. She describes difficulty swallowing.,"1. Further investigations reveal mild iron deficiency.
+3. The obstetrician repeats the complete blood cell count 2 weeks later.
+5. She describes difficulty swallowing.
+6. A reticulocyte count is performed and found elevated at 180 x 109/L.
+7. The obstetrician requests a hematology consult.
+8. The following additional results were found: Negative DAT, normal clotting screen, elevated LDH (2000 IU/L), normal urea and electrolytes, normal alanine aminotransferase (ALT), anisocytosis, poikilocytosis, no fragments, no agglutination, polychromasia and presence of hemosiderin in the urine.",no,not_enough_info,Difficulty swallowing says nothing about allergies.
+14,sigir-201513,NCT00001220,inclusion,"Those patients at risk for oropharyngeal dysfunction will be screened initially by completing a self-assessment swallowing questionnaire, and by an interview with staff and/or family members. Patients who demonstrate appropriate signs and symptoms of dysphagia and oral motor impairment on the screening assessment will be considered for the protocol:",met,"The patient exhibits signs of oropharyngeal dysfunction, including drooling and a muffled 'hot potato' voice, which are indicative of dysphagia and oral motor impairment.","1. He is toxic-appearing, and leans forward while sitting on his mother's lap. | 2. He is drooling and speaks with a muffled ""hot potato"" voice.","1. He is toxic-appearing, and leans forward while sitting on his mother's lap.
+2. He is drooling and speaks with a muffled ""hot potato"" voice.
+3. The parents deny the possibility of foreign body ingestion or trauma, and they report that they are delaying some of his vaccines.",partly,not_enough_info,The rule describes a screening procedure; the note shows swallowing problems but no screening.
+15,trec-202139,NCT03055481,exclusion,"Patients with low-birth-weight, early onset jaundice before 48 hours of age, perinatal asphyxia, antimicrobial therapy or respiratory disorders. Patients with jaundice caused by hemolysis, or functional or anatomic obstruction. Patients who need treatments except for phototherapy.",met,"The patient has jaundice, as indicated by yellow sclera and an icteric body, which is a key criterion for exclusion under the rule.",6. Her sclera are yellow and her body is icteric.,"2. The family history is unremarkable.
+3. The baby is breastfed.
+4. Vital signs are reported as: axillary temperature: 36.3°C, heart rate: 154 beats/min, respiratory rate: 37 breaths/min, and blood pressure: 65/33 mm Hg.
+5. Her weight is 3.2 kg, length is 53 cm, and head circumference 36 cm.
+6. Her sclera are yellow and her body is icteric.
+7. No murmurs or any other abnormalities are  detected in the heart and lung auscultation.
+8. Her liver and spleen are normal on palpation.",no,not_enough_info,Jaundice alone does not meet the listed exclusions; birth weight is normal and the onset time is not visible.
+16,trec-202146,NCT04043390,inclusion,Adult with presumptive TB,met,The chest X-ray showing infiltrate in the middle of the left lung with signs of cavitation is consistent with a presumptive diagnosis of tuberculosis (TB).,5. Chest X-ray showed infiltrate in the middle of left lung with diameter of 1.8 cm with signs of cavitation.,"2. He is a previously healthy man, working as an engineer in a high tech company.
+3. He doesn't smoke o use any illicit drugs.
+4. He was febrile (38 c) with heart rate of 115 b/min, respiratory rate of 22, BP of 125/75 mmHg and O2 sat of 97%.
+5. Chest X-ray showed infiltrate in the middle of left lung with diameter of 1.8 cm with signs of cavitation.
+7. Lab study is reported bellow:
+Hgb: 13 g/dl
+WBC: 14000 /mm3
+Plt: 300000 /ml
+AST: 13 U/L
+ALT: 15 U/L
+Alk P: 53 U/L
+Bill total: 0.6 mg/dl
+Na: 137 mEq/l
+K: 4 mEq/l
+Creatinine: 0.5 mg/dl
+BUN: 10 mg/dl
+ESR: 120 mm/hr",yes,met,"Fever, cavitating infiltrate and ESR 120 in an adult: presumptive TB is reasonable."
+17,sigir-20155,NCT02218580,inclusion,Stable dosages of medications and absence of intra-articular corticosteroid injections for 4 weeks prior to enrolment,not_met,"The patient has intermittent fevers and chest pain, which may indicate an active inflammatory or infectious process, suggesting instability in her condition and not meeting the requirement of 'stable dosages of medications and absence of intra-articular corticosteroid injections for 4 weeks prior to enrolment'.","1. Initially she had right ankle swelling and difficulty standing up and walking, all of which resolved after a few days. | 2. For the past several days she has had pain, swelling and stiffness in her knees, hips and right elbow. | 3. She also reports intermittent fevers ranging from 38.2 to 39.4 degrees Celsius and chest pain.","1. Initially she had right ankle swelling and difficulty standing up and walking, all of which resolved after a few days.
+2. For the past several days she has had pain, swelling and stiffness in her knees, hips and right elbow.
+3. She also reports intermittent fevers ranging from 38.2 to 39.4 degrees Celsius and chest pain.",no,not_enough_info,Joint symptoms say nothing about medication dosages or steroid injections.
+18,trec-202226,NCT04322435,exclusion,Patients with somatotropic deficiency associated with adrenal insufficiency.,met,"The patient's symptoms and the lack of response to ACTH suggest adrenal insufficiency, which is associated with somatotropic deficiency.","0. A 33-year-old woman comes to clinic complaining of progressive fatigue, decreased appetite, and 11-lb weight loss in the past 2 months. | 3. Physical examination shows a generalized increase in pigmentation of the skin.","0. A 33-year-old woman comes to clinic complaining of progressive fatigue, decreased appetite, and 11-lb weight loss in the past 2 months.
+2. She has no other medical conditions and does not use tobacco, alcohol, or illicit drugs.
+3. Physical examination shows a generalized increase in pigmentation of the skin.
+4. Measurement of serum cortisol before and after administration of exogenous adrenocorticotropic hormone (ACTH) shows no difference in the levels.",no,not_enough_info,Hyperpigmentation points to primary adrenal failure; growth hormone deficiency is not mentioned.
+19,trec-20219,NCT01850498,inclusion,"Have one of the following seizure types: (a) partial seizures with secondary generalization, which results in visible clonic or tonic-clonic motor behavior; (b) primarily generalized seizures (in patients with either primary [idiopathic] or secondary [symptomatic] generalized epilepsy), which may involve the following depending on the motor manifestation observed: myoclonic seizures, clonic seizures, tonic-clonic seizures, or atonic seizures.",met,"The patient is described as having focal epilepsy with secondary generalization, which aligns with the inclusion rule's criterion (a) of partial seizures with secondary generalization.","1. Per outside medical patient was felt to have focal epilepsy with secondary generalization, likely due to anoxic brain injury at birth, and probably related to the atrophic changes seen on MRI, particularly in the left temporal lobe.","0. 41 year old man with history of severe intellectual disability, CHF, epilepsy presenting with facial twitching on the right and generalized shaking in at his NH which required 20 mg valium to cease seizure activity.
+1. Per outside medical patient was felt to have focal epilepsy with secondary generalization, likely due to anoxic brain injury at birth, and probably related to the atrophic changes seen on MRI, particularly in the left temporal lobe.
+4. He was maintained on Dilantin and phenobarbital.
+6. He was recently tapered off Dilantin, and it was felt that perhaps this medication was necessary to maintain him seizure free.
+7. The patient had no further events during the hospital course and was back at his baseline at the time of discharge.
+8. Full EEG reports are pending at the time of dictation.",yes,met,Focal epilepsy with secondary generalization is stated.
+20,sigir-201410,NCT01121510,exclusion,Symptomatic leg ischemia in the target vessel limb including severe claudication or weak/absent pulse,met,The patient's complaint of a cool right foot and the presence of a pulsatile mass with loss of distal pulses and a bruit suggest symptomatic leg ischemia in the target vessel limb.,"1. She is now complaining of a cool right foot. | 2. Upon examination she has a pulsatile mass in her right groin with loss of distal pulses, and auscultation reveals a bruit over the point at which the right femoral artery was entered.","1. She is now complaining of a cool right foot.
+2. Upon examination she has a pulsatile mass in her right groin with loss of distal pulses, and auscultation reveals a bruit over the point at which the right femoral artery was entered.",yes,met,Cool foot and loss of distal pulses in that limb.
+21,trec-202145,NCT00495638,inclusion,A. For PAH in children and adolescents with SCD:,not_met,"The patient has severe pain that is not adequately managed by oxycodone, and he was sent to the emergency department for IV pain modulators, which suggests a need for more aggressive pain management. However, there is no direct evidence of PAH (pulmonary arterial hypertension) or SCD (sickle cell disease) in the note. The presence of HbS (91%) in the hemoglobin electrophoresis indicates SCD, but there is no mention of PAH or its associated symptoms such as dyspnea, chest pain, or elevated pulmonary artery pressure. Therefore, the inclusion rule for PAH in children and adolescents with SCD is not met.",1. The patient had severe pain in his lower back that radiated to both thighs scored 9 out of 10. | 3. He also had the same symptoms in past two weeks treated with oxycodone which was not beneficial to his pain. | 4. His PCP sent him to the emergency department to receive intra venous pain modulators.,"1. The patient had severe pain in his lower back that radiated to both thighs scored 9 out of 10.
+3. He also had the same symptoms in past two weeks treated with oxycodone which was not beneficial to his pain.
+4. His PCP sent him to the emergency department to receive intra venous pain modulators.
+6. No splenomegaly was detected in the physical exam.
+8. He won't smoke or uses any illicit drugs.
+9. The lab study is as bellow:
+Hgb: 8 g/dl
+WBC: 10000 /mm3
+Plt: 300000 /ml
+MCV: 106 fL
+Hemoglobine electrophoresis: 91% HbS 6%HbF 3%HbA2
+AST: 22 U/L
+ALT: 43 U/L
+Alk P: 53 U/L
+Ferritin: 1200 ng/ml",no,not_enough_info,"This is a section heading, not a criterion."
+22,trec-202249,NCT00005571,inclusion,Patients with joint disease or replacement that would interfere with patient's ability to perform muscle testing will be excluded.,not_met,"The patient has difficulty lifting her arms above her head and getting up from a chair, which suggests joint disease or replacement that could interfere with muscle testing. Additionally, the presence of red papules over joints of her hands and gradual worsening of weakness supports the inference of joint-related issues.",1. She also has difficulty lifting her arms above her head and getting up from a chair. | 2. The weakness seems to get worse gradually. | 6. There are some red papules over joints of her hands.,"1. She also has difficulty lifting her arms above her head and getting up from a chair.
+2. The weakness seems to get worse gradually.
+5. Physical examination shows an erythematous rash on the upper eyelids.
+6. There are some red papules over joints of her hands.
+7. The rest of the physical examination is unremarkable.
+9. Muscle biopsy shows perifascicular inflammation and atrophy of the fascicle and surrounding blood vessels.",partly,not_enough_info,"The text is an exclusion filed as an inclusion; Gottron papules are skin findings, not joint disease, and the note does not settle joint disease."
+23,trec-202139,NCT04099602,inclusion,no proven sepsis diagnosis,not_met,"The patient has jaundice (sclera are yellow and body is icteric), which is a sign of possible sepsis or other serious condition, suggesting the presence of sepsis.",6. Her sclera are yellow and her body is icteric.,"2. The family history is unremarkable.
+3. The baby is breastfed.
+4. Vital signs are reported as: axillary temperature: 36.3°C, heart rate: 154 beats/min, respiratory rate: 37 breaths/min, and blood pressure: 65/33 mm Hg.
+5. Her weight is 3.2 kg, length is 53 cm, and head circumference 36 cm.
+6. Her sclera are yellow and her body is icteric.
+7. No murmurs or any other abnormalities are  detected in the heart and lung auscultation.
+8. Her liver and spleen are normal on palpation.",no,not_enough_info,Jaundice says nothing about a proven sepsis diagnosis.
+24,trec-20219,NCT04553354,inclusion,All patients with focal epilepsy who are refractory to medical treatment.,not_met,"The patient has a history of focal epilepsy with secondary generalization, and he was maintained on antiepileptic medications (Dilantin and phenobarbital). However, the rule requires the patient to be refractory to medical treatment, which is not explicitly stated or directly supported by the note. The note does not provide evidence that the patient's epilepsy is refractory to medical treatment.","1. Per outside medical patient was felt to have focal epilepsy with secondary generalization, likely due to anoxic brain injury at birth, and probably related to the atrophic changes seen on MRI, particularly in the left temporal lobe. | 4. He was maintained on Dilantin and phenobarbital.","0. 41 year old man with history of severe intellectual disability, CHF, epilepsy presenting with facial twitching on the right and generalized shaking in at his NH which required 20 mg valium to cease seizure activity.
+1. Per outside medical patient was felt to have focal epilepsy with secondary generalization, likely due to anoxic brain injury at birth, and probably related to the atrophic changes seen on MRI, particularly in the left temporal lobe.
+4. He was maintained on Dilantin and phenobarbital.
+6. He was recently tapered off Dilantin, and it was felt that perhaps this medication was necessary to maintain him seizure free.
+7. The patient had no further events during the hospital course and was back at his baseline at the time of discharge.
+8. Full EEG reports are pending at the time of dictation.",partly,not_met,"Seizure-free on two drugs until one was tapered, so not refractory; reasonable but not stated directly."
+25,sigir-201514,NCT01181154,inclusion,"AIHA defined at time of diagnosis by a Hgb level £ 10 g/dL, with a reticulocytes count > 120 109/L, signs of hemolysis (at least a haptoglobin level < 4 mg/L), and a positive direct antiglobulin test (DAT) ( IgG or IgG + complement pattern).",not_met,"The patient has an elevated reticulocyte count (180 x 109/L), which meets the reticulocytes count > 120 109/L criterion. However, the direct antiglobulin test (DAT) is negative, which disqualifies the patient from meeting the AIHA definition. The presence of hemolysis is supported by elevated LDH (2000 IU/L) and anisocytosis, but the absence of a positive DAT means the AIHA criteria are not fully met.","6. A reticulocyte count is performed and found elevated at 180 x 109/L. | 8. The following additional results were found: Negative DAT, normal clotting screen, elevated LDH (2000 IU/L), normal urea and electrolytes, normal alanine aminotransferase (ALT), anisocytosis, poikilocytosis, no fragments, no agglutination, polychromasia and presence of hemosiderin in the urine.","1. Further investigations reveal mild iron deficiency.
+3. The obstetrician repeats the complete blood cell count 2 weeks later.
+5. She describes difficulty swallowing.
+6. A reticulocyte count is performed and found elevated at 180 x 109/L.
+7. The obstetrician requests a hematology consult.
+8. The following additional results were found: Negative DAT, normal clotting screen, elevated LDH (2000 IU/L), normal urea and electrolytes, normal alanine aminotransferase (ALT), anisocytosis, poikilocytosis, no fragments, no agglutination, polychromasia and presence of hemosiderin in the urine.",yes,not_met,"The DAT is negative, which this definition of AIHA requires to be positive."
+26,trec-202211,NCT04819958,inclusion,"Histology confirmed gastric adenocarcinoma (papillary, tubular, mucinous, signet ring cell, or poorly differentiated) confirmed pathologically by endoscopic biopsy.",not_met,"The patient's note does not mention any histological confirmation of gastric adenocarcinoma. The presence of weight loss may suggest a possible malignancy, but it is not sufficient to confirm the histology required by the rule.",0. A 63-year-old man comes to the clinic for recent unintentional weight loss.,"0. A 63-year-old man comes to the clinic for recent unintentional weight loss.
+2. He has no known medical problems and takes no medications.
+3. His blood pressure is 130/75 and pulse rate is 88/min.
+4. He is not febrile.",no,not_enough_info,Weight loss does not rule out gastric adenocarcinoma; no biopsy is reported.
+27,trec-20226,NCT02825095,inclusion,pleural biopsy - surgically obtained - with diagnosis of pleural malignancy,not_met,"The biopsy findings describe proliferation of epithelioid-type cells with very long microvilli, which is suggestive of a malignancy but does not explicitly confirm a diagnosis of pleural malignancy.",8. Biopsy shows proliferation of epithelioid-type cells with very long microvilli.,"0. A 61-year-old man comes to the clinic due to nonproductive cough and progressive dyspnea.
+3. On examination, there are decreased breath sounds and percussive dullness at the base of the left lung.
+4. Other vital signs are normal.
+5. Abdomen is soft without tenderness.
+8. Biopsy shows proliferation of epithelioid-type cells with very long microvilli.",no,not_enough_info,"The biopsy (epithelioid cells, long microvilli) suggests mesothelioma, a pleural malignancy, so 'not met' is wrong; whether it was obtained surgically is not stated."
+28,trec-202249,NCT03918356,inclusion,protein accumulation or 15-18 mm filaments.,met,"The muscle biopsy findings of perifascicular inflammation and atrophy suggest protein accumulation, which meets the inclusion rule.",9. Muscle biopsy shows perifascicular inflammation and atrophy of the fascicle and surrounding blood vessels.,"1. She also has difficulty lifting her arms above her head and getting up from a chair.
+2. The weakness seems to get worse gradually.
+5. Physical examination shows an erythematous rash on the upper eyelids.
+6. There are some red papules over joints of her hands.
+7. The rest of the physical examination is unremarkable.
+9. Muscle biopsy shows perifascicular inflammation and atrophy of the fascicle and surrounding blood vessels.",no,not_enough_info,Perifascicular atrophy is dermatomyositis; protein accumulation or 15-18 nm filaments are not reported.
+29,trec-202249,NCT02234388,exclusion,:,not_met,"The muscle biopsy findings of perifascicular inflammation and atrophy suggest a myopathy, which is not a disqualifying condition for the exclusion rule.",9. Muscle biopsy shows perifascicular inflammation and atrophy of the fascicle and surrounding blood vessels.,"1. She also has difficulty lifting her arms above her head and getting up from a chair.
+2. The weakness seems to get worse gradually.
+5. Physical examination shows an erythematous rash on the upper eyelids.
+6. There are some red papules over joints of her hands.
+7. The rest of the physical examination is unremarkable.
+9. Muscle biopsy shows perifascicular inflammation and atrophy of the fascicle and surrounding blood vessels.",no,not_applicable,"Empty criterion (':'), left over from the trial text."
+30,trec-202249,NCT01315938,inclusion,-,met,"The muscle biopsy findings of perifascicular inflammation and atrophy suggest a progressive muscle disorder, which is consistent with the clinical presentation of worsening weakness.",9. Muscle biopsy shows perifascicular inflammation and atrophy of the fascicle and surrounding blood vessels.,"1. She also has difficulty lifting her arms above her head and getting up from a chair.
+2. The weakness seems to get worse gradually.
+5. Physical examination shows an erythematous rash on the upper eyelids.
+6. There are some red papules over joints of her hands.
+7. The rest of the physical examination is unremarkable.
+9. Muscle biopsy shows perifascicular inflammation and atrophy of the fascicle and surrounding blood vessels.",no,not_applicable,"Empty criterion ('-'), left over from the trial text."
+31,sigir-201524,NCT02559310,inclusion,Have an acute illness (7 days duration) with at least 3 of the following symptoms consistent with a lower respiratory tract infection (new or worsening):,met,"The patient has right-sided chest pain aggravated by coughing, expiratory wheezing, decreased breath sounds, and egophany in the left lower lung field, which are consistent with lower respiratory tract infection symptoms. The duration of illness is not explicitly stated, but the presence of multiple symptoms supports the inclusion rule.","2. He has right-sided chest pain that is aggravated by coughing. | 4. Vitals signs include temperature 103.4, pulse 105, blood pressure 120/80, and respiratory rate 15. | 5. Lung exam reveals expiratory wheezing, decreased breath sounds, and egophany in the left lower lung field.","2. He has right-sided chest pain that is aggravated by coughing.
+3. His wife also had cold symptoms a week ago but is now feeling well.
+4. Vitals signs include temperature 103.4, pulse 105, blood pressure 120/80, and respiratory rate 15.
+5. Lung exam reveals expiratory wheezing, decreased breath sounds, and egophany in the left lower lung field.",partly,met,"Fever, chest pain with cough and abnormal lung findings make 3 symptoms; the 7-day duration is not stated."
+32,trec-202249,NCT03293615,exclusion,"Neuromuscular pathology different from inflammatory myopathy,",not_met,"The muscle biopsy findings of perifascicular inflammation and atrophy suggest a specific pattern consistent with inflammatory myopathy, which is a type of neuromuscular pathology. The rule excludes patients with neuromuscular pathology different from inflammatory myopathy, so this patient's condition does not meet the exclusion criterion.",9. Muscle biopsy shows perifascicular inflammation and atrophy of the fascicle and surrounding blood vessels.,"1. She also has difficulty lifting her arms above her head and getting up from a chair.
+2. The weakness seems to get worse gradually.
+5. Physical examination shows an erythematous rash on the upper eyelids.
+6. There are some red papules over joints of her hands.
+7. The rest of the physical examination is unremarkable.
+9. Muscle biopsy shows perifascicular inflammation and atrophy of the fascicle and surrounding blood vessels.",yes,not_met,"The biopsy shows an inflammatory myopathy, so no other neuromuscular pathology is suggested."
+33,sigir-201519,NCT00683722,exclusion,The participant with clinically relevant uncontrolled medical condition not associated with COPD.,not_met,"The patient's moderate respiratory distress, distended neck veins, barrel-shaped chest, and wheezes suggest a clinically relevant uncontrolled medical condition, likely related to COPD.","1. She is in moderate respiratory distress after walking from the waiting room to the examination room. | 2. Physical exam reveals mildly distended neck veins, a barrel-shaped chest, and moderate inspiratory and expiratory wheezes.","1. She is in moderate respiratory distress after walking from the waiting room to the examination room.
+2. Physical exam reveals mildly distended neck veins, a barrel-shaped chest, and moderate inspiratory and expiratory wheezes.
+3. She has smoked 1 to 2 packs per days for the past 47 years.",no,not_enough_info,The absence of other uncontrolled conditions cannot be inferred from these findings.
+34,sigir-201521,NCT01959048,exclusion,"Active, chronic conditions such as: Inflammatory bowel disease, Crohn's disease, Short bowel syndrome, Ulcerative or ischemic colitis",not_met,"The presence of ellipsoidal cysts with smooth, well-defined walls and 2+ nuclei on an iodine-stained stool smear is indicative of Giardia lamblia infection, which is not listed in the exclusion rule. There is no evidence of the specified chronic conditions (e.g., inflammatory bowel disease, Crohn's disease, etc.) that would meet the exclusion rule.","4. An iodine-stained stool smear revealed ellipsoidal cysts with smooth, well-defined walls and 2+ nuclei.","1. Stools are greasy and foul-smelling.
+2. He also has loss of appetite and malaise.
+3. He recently returned home from a hiking trip in the mountains where he drank water from natural sources.
+4. An iodine-stained stool smear revealed ellipsoidal cysts with smooth, well-defined walls and 2+ nuclei.",partly,not_enough_info,"Giardia explains the symptoms, but that does not rule out chronic bowel disease."
+35,trec-20216,NCT04679324,inclusion,Confirmed C. difficile infection based on positive C. difficile toxin PCR testing and clinical evidence of diarrhea,not_met,"The patient was treated with vancomycin for an extended course of 6 weeks due to recurrent C. difficile, which suggests a history of C. difficile infection. However, the rule requires confirmation based on positive C. difficile toxin PCR testing and clinical evidence of diarrhea, which are not explicitly stated in the note.",3. Was also txd for Cdiff at that time for 14 d. course with po vanco. | 7. Patient was treated with Vanco for an extended course of 6 weeks given her recurrent C diff.,"3. Was also txd for Cdiff at that time for 14 d. course with po vanco.
+4. Pt was initially admitted to the ICU and was septic on pressors (levophed) until the morning of [**8-26**] with leukocytosis but no fever.
+6. Patient was placed on Vanco po, Flagyl IV and Flagyl po initially, and when patient improved she was transitioned to Vanco oral and Flagyl oral on [**8-29**].
+7. Patient was treated with Vanco for an extended course of 6 weeks given her recurrent C diff.
+8. Pt was also encouraged to take probiotics and to bleach her home when she was discharged.",no,not_enough_info,"She has recurrent C. difficile, so 'not met' is wrong; toxin PCR and diarrhoea at entry are not stated."
+36,trec-202221,NCT04293484,inclusion,"Treatment with steady regimen of riluzole for a minimum of 1 month before study entry, and desiring its continuation",not_met,"The patient has a neuromuscular disease, but there is no mention of treatment with riluzole or its duration.",0. A 47-year-old man comes to the clinic for the follow up of his neuromuscular disease.,"0. A 47-year-old man comes to the clinic for the follow up of his neuromuscular disease.
+1. He experienced gradual, progressive weakness of the left upper extremity over the last year.
+3. BP is 120/75, PR is 80 and temperature is 37 C. Reflexes are brisk in the upper extremities, and the plantar responses are extensor.
+4. Mild gait ataxia is present.",no,not_enough_info,Nothing about riluzole in the note.
+37,trec-202162,NCT02759653,inclusion,Symptomatic carotid artery disease,not_met,"The presence of a systolic murmur in the neck suggests possible carotid artery disease, but the note does not explicitly state that the patient has symptomatic carotid artery disease. The murmur may be related to carotid bruit, which is a sign of carotid artery stenosis, but the absence of confirmed symptoms or diagnostic confirmation of carotid artery disease means the rule is not met.","6. Neck auscultation revealed a systolic murmur 3+/6+ in the neck, radiating to the skull.","0. A 46-year-old man presents with dizziness and frequent headaches.
+3. His fasting glucose and triglyceride levels (85 and 158 mg/dL, resp.)
+4. were within normal limits.
+5. The patient reported no use of lipid-lowering medications.
+6. Neck auscultation revealed a systolic murmur 3+/6+ in the neck, radiating to the skull.
+8. For the LICA, the peak-systolic (PSV) and end-diastolic velocity (EDV) cutoff values were 208.5 cm/s and 54.5 cm/s, respectively; RICA PSV was 91.72 cm/s and RICA EDV was 37.37 cm/s.",no,not_enough_info,Dizziness with a carotid bruit and a high left ICA velocity suggests symptomatic carotid disease; 'not met' is not supported.
+38,trec-202222,NCT01253629,inclusion,"Patients with Fragile X Syndrome, who are at least moderately ill based on a Clinical Global Impression Severity score of at least 4 and have qualifying scores on the ABC-C and IQ test at Visit 1",not_met,"The patient is not diagnosed with Fragile X Syndrome, which is a required criterion for the inclusion rule.",1. The boy is going to a school for students with learning disabilities.,"1. The boy is going to a school for students with learning disabilities.
+2. The patient was adopted, and his immunizations are up to date.
+5. He is not using any medications and vital signs are within normal levels.
+6. His blood chemistry analysis as bellow:
+Blood Chemistry Value      Normal Range     Patient Value
+Glucose                    90-120 mg/dl     95 mg/dl
+BUN (Blood Urea Nitrogen)  7-24 mg/dl       10 mg/dl
+Creatinine                 0.7-1.4 mg/dl    0.8 mg/dl
+Calcium                    8.5-10.5 mg/dl   9 mg/dl
+Sodium                     134-143 mEq/L    135 mEq/L
+Potassium                  3.5-4.5 mEq/L    3.7 mEq/L
+Chloride                   95-108 mEq/L     98 mEq/L
+CO2                        20-30 mEq/L      25 mEq/L
+Blood pH                   7.38-7.42        7.
+7. 39",no,not_enough_info,Attending a learning-disability school does not rule out Fragile X; no genetic test is reported.
+39,sigir-201417,NCT00630513,inclusion,"Adult patients ( > 18 years) requiring surgical intervention within 24 hours of diagnosis, for localized IAI infections (i.e extending beyond the organ wall but confined near the hollow viscus, mild to moderate in severity):",met,"The patient required surgical intervention (exploratory laparotomy and drainage of a ruptured liver abscess) within 24 hours of diagnosis, as indicated by the timing of the procedure and the clinical context of a localized IAI infection.","3. Exploratory laparotomy reveals a ruptured liver abscess, which is then surgically drained.","1. The physical examination is remarkable for tenderness and positive Murphy sign.
+2. Abdominal ultrasound shows hepatomegaly and abundant free intraperitoneal fluid.
+3. Exploratory laparotomy reveals a ruptured liver abscess, which is then surgically drained.
+4. After surgery, the patient is taken to the ICU.",partly,not_enough_info,"Surgery for a ruptured liver abscess fits an intra-abdominal infection, but free fluid and ICU care suggest it is not localized or mild; age is not visible."
+40,trec-202155,NCT03957720,exclusion,Neoplastic Disease,met,"The patient has a low serum caeruloplasmin and raised urine copper excretion, which are indicative of Wilson's disease, a neoplastic disease.","6. His laboratory study was significant for a low serum caeruloplasmin (0.05 g/l), and a raised 24 hour urine copper excretion (120 μg/24 h).","2. Later the tremor became continuous and extended to both hands and legs and even at rest.
+3. The Kayser-Fleischer' ring was detected in the ophthalmologic exam.
+4. The physical exam revealed jaundice, hepatosplenomegaly and hypotonia of the upper limbs.
+5. He had a constant smile on his face, however, he has aggressive behavior according to his parents' explanation.
+6. His laboratory study was significant for a low serum caeruloplasmin (0.05 g/l), and a raised 24 hour urine copper excretion (120 μg/24 h).",no,not_enough_info,Wilson disease labs say nothing about cancer.
+41,trec-202173,NCT03266913,inclusion,Gestational age between 35-42 weeks,not_met,"The patient is a 3-day-old infant, which indicates she is not within the gestational age range of 35-42 weeks.",0. The patient is a 3-day-old female infant with jaundice that started one day ago.,"0. The patient is a 3-day-old female infant with jaundice that started one day ago.
+2. Vital signs were reported as: axillary temperature: 36.3°C, heart rate: 154 beats/min, respiratory rate: 37 breaths/min, and blood pressure: 65/33 mm Hg.
+3. Her weight is 2.1 kg, length is 45 cm, and head circumference 32 cm.
+4. She presents with yellow sclera and icteric body.
+5. Her liver and spleen are normal to palpation.",no,not_enough_info,"Age 3 days says nothing about gestational age (the low weight, not cited, may hint at prematurity)."
+42,trec-202129,NCT02999386,exclusion,"Also, vulnerable populations (children, and pregnant women), and alcoholics will be excluded from the study.",not_met,"The patient is an adult male with no indication of being a child or pregnant woman. There is no mention of alcohol use or dependence, so he does not meet the exclusion criteria for vulnerable populations such as alcoholics.","1. He presents to the emergency room with hyperglycemia and concern for possible diabetic ketoacidosis after not taking his insulin for 3 days. | 2. The patient reports that he is currently homeless and has lost his supply of insulin, syringes, glucometer, and glucose testing supplies. | 6. Most recently, he has been using insulin glargine 55 units once daily, and insulin aspart sliding scale 3 times daily.","1. He presents to the emergency room with hyperglycemia and concern for possible diabetic ketoacidosis after not taking his insulin for 3 days.
+2. The patient reports that he is currently homeless and has lost his supply of insulin, syringes, glucometer, and glucose testing supplies.
+4. At the time, he was experiencing polyuria, polydipsia, and polyphagia.
+6. Most recently, he has been using insulin glargine 55 units once daily, and insulin aspart sliding scale 3 times daily.
+8. With this episode of hyperglycemia, he is not experiencing any nausea, vomiting, or abdominal discomfort, and he appears well.
+9. His lab studies showed:
+A1c: 11.3%
+Creatinine: 0.9 mg/dL with eGFR >60 mL/min
+Aspartate aminotransferase (AST): 17 U/L
+Alanine aminotransferase (ALT): 14 U/L
+Beta-hydroxybutyrate: 0.1 mmol/L
+Bicarbonate: 25 mEq/L
+Anion Gap: 14 mEq/L",partly,not_enough_info,"An adult man, so not a child or pregnant, but alcohol use is not stated."
+43,trec-202123,NCT01026532,exclusion,"Major health problems such as autoimmune disease, heart disease, type I and II diabetes, uncontrolled hypertension or lung diseases other than asthma. The listed health problems are definitive exclusion but decisions regarding major health problems not listed will be based upon the judgment of the investigator.",not_met,"The patient has a family history of asthma, but there is no direct evidence of asthma or other listed major health problems such as autoimmune disease, heart disease, type I and II diabetes, uncontrolled hypertension, or lung diseases other than asthma. The presence of asthma in the family history does not confirm the patient has asthma or any of the listed exclusion criteria.",9. His family history is significant for asthma in his father and sister.,"0. A 39-year-old man came to the clinic with cough and shortness of breath that was not relieved by  his inhaler.
+2. He doubled his oral corticosteroids in the past week.
+4. The symptoms become more bothersome within 1-2 hours of starting work every day and worsen throughout the work week.
+5. His symptoms improve within 1-2 hours outside the workplace.
+8. He doesn't smoke or use illicit drugs.
+9. His family history is significant for asthma in his father and sister.
+10. He currently uses inhaled corticosteroid (ICS) and fluticasone 500 mcg/salmeterol 50 mcg, one puff twice daily.",no,not_enough_info,Family history of asthma says nothing about his own health problems; the note does not list them.
+44,trec-202144,NCT04509310,inclusion,Limited mobility due to degenerative scoliosis,met,"The scoliotic curve is measured as 45 degrees, which is a clear indication of degenerative scoliosis and suggests limited mobility.",8. The scoliotic curve is measured as 45 degree.,"2. He used to be able to play routine activities such as basketball and soccer, however, he recently has problem doing them.
+4. He prefer lying down most of the time.
+5. He is not happy with his body gesture and complaints of shoulder imbalance and shifting his head to right.
+6. Patient is a well-dressed and well-nourished adolescent who is alert and cooperative.
+7. The left shoulder is slightly higher than the right shoulder.
+8. The scoliotic curve is measured as 45 degree.",no,not_met,"He is an adolescent, so the scoliosis is not degenerative."
+45,trec-202156,NCT01029275,inclusion,unsuppressed GH secretion after a glucose load and elevated IGF-1 plasma levels,not_met,"The patient has a history of Acromegaly and underwent surgery, but his random GH level is 4 ug/L, which is below the threshold for unsuppressed GH secretion. There is no evidence of elevated IGF-1 levels.",0. The patient is a 41-year-old man and a known case of Acromegaly who underwent transsphenoidal surgery 4 months ago. | 3. His random GH level is 4 ug/L.,"0. The patient is a 41-year-old man and a known case of Acromegaly who underwent transsphenoidal surgery 4 months ago.
+1. He came to the clinic for the follow up lab studies after his primary resection surgery.
+3. His random GH level is 4 ug/L.
+6. After his surgery he takes only vitamin D and multivitamins.",no,not_enough_info,"A random GH level is not a glucose suppression test, and IGF-1 is not given."
+46,trec-202226,NCT00442390,inclusion,Female adrenal failure,met,"The patient is a woman with no other medical conditions and has a lack of response to exogenous ACTH, which is consistent with adrenal failure.","0. A 33-year-old woman comes to clinic complaining of progressive fatigue, decreased appetite, and 11-lb weight loss in the past 2 months. | 3. Physical examination shows a generalized increase in pigmentation of the skin.","0. A 33-year-old woman comes to clinic complaining of progressive fatigue, decreased appetite, and 11-lb weight loss in the past 2 months.
+2. She has no other medical conditions and does not use tobacco, alcohol, or illicit drugs.
+3. Physical examination shows a generalized increase in pigmentation of the skin.
+4. Measurement of serum cortisol before and after administration of exogenous adrenocorticotropic hormone (ACTH) shows no difference in the levels.",partly,met,"A woman with fatigue, weight loss, hyperpigmentation and a flat ACTH test (sentence 4, not cited): adrenal failure."
+47,trec-202139,NCT03055481,inclusion,Asian full-term neonates with jaundice between 48 and 96 hours of age.,met,"The patient has jaundice, as indicated by yellow sclera and icteric body, which is consistent with the rule's requirement of jaundice between 48 and 96 hours of age.",6. Her sclera are yellow and her body is icteric.,"2. The family history is unremarkable.
+3. The baby is breastfed.
+4. Vital signs are reported as: axillary temperature: 36.3°C, heart rate: 154 beats/min, respiratory rate: 37 breaths/min, and blood pressure: 65/33 mm Hg.
+5. Her weight is 3.2 kg, length is 53 cm, and head circumference 36 cm.
+6. Her sclera are yellow and her body is icteric.
+7. No murmurs or any other abnormalities are  detected in the heart and lung auscultation.
+8. Her liver and spleen are normal on palpation.",no,not_enough_info,"Ethnicity, term birth and the age in hours are not in the visible note."
+48,trec-20218,NCT02029443,inclusion,for Treatment Subgroups,not_met,"The patient completed four cycles of FCR therapy, which indicates prior chemotherapy.","4. He then completed four cycles of FCR therapy, which he completed back in 09/[**2119**].","1. He presented with his disease back in [**10/2119**] with an elevated white count and LDH.
+3. He did have some bulky lymphadenopathy.
+4. He then completed four cycles of FCR therapy, which he completed back in 09/[**2119**].
+6. He then presented in [**7-/2122**] with a rising white count, approximately 50% lymphocytes, and a mildly elevated LDH.
+7. He also had some mild worsening palpable lymphadenopathy.
+8. He then received four cycles of PCR, but did not have much in the way of response and his treatment regimen was switched to R-CVP of which he received two cycles.
+10. He did have resolution of his lymphocytosis, and his white count has come down nicely, but did not have much in the way of response in terms of reducing his bulky lymphadenopathy.",no,not_enough_info,"A heading ('for Treatment Subgroups'), not a criterion."
+49,trec-202145,NCT03150433,inclusion,Reports chronic pain,met,"The patient's severe lower back pain radiating to both thighs, which was not alleviated by oxycodone, indicates chronic pain.",1. The patient had severe pain in his lower back that radiated to both thighs scored 9 out of 10.,"1. The patient had severe pain in his lower back that radiated to both thighs scored 9 out of 10.
+3. He also had the same symptoms in past two weeks treated with oxycodone which was not beneficial to his pain.
+4. His PCP sent him to the emergency department to receive intra venous pain modulators.
+6. No splenomegaly was detected in the physical exam.
+8. He won't smoke or uses any illicit drugs.
+9. The lab study is as bellow:
+Hgb: 8 g/dl
+WBC: 10000 /mm3
+Plt: 300000 /ml
+MCV: 106 fL
+Hemoglobine electrophoresis: 91% HbS 6%HbF 3%HbA2
+AST: 22 U/L
+ALT: 43 U/L
+Alk P: 53 U/L
+Ferritin: 1200 ng/ml",partly,not_enough_info,Severe pain over two weeks; 'chronic' is not established.
+50,sigir-201410,NCT00471289,inclusion,"At least one patent crural (anterior tibial, posterior tibial or peroneal) artery with expected unobstructed runoff to ankle level after treatment",not_met,"The patient has a pulsatile mass in the right groin with loss of distal pulses and a bruit, indicating possible arterial occlusion or obstruction, which suggests that the crural artery may not have expected unobstructed runoff to the ankle level after treatment.","1. She is now complaining of a cool right foot. | 2. Upon examination she has a pulsatile mass in her right groin with loss of distal pulses, and auscultation reveals a bruit over the point at which the right femoral artery was entered.","1. She is now complaining of a cool right foot.
+2. Upon examination she has a pulsatile mass in her right groin with loss of distal pulses, and auscultation reveals a bruit over the point at which the right femoral artery was entered.",partly,not_enough_info,Loss of distal pulses now does not show whether a crural artery will be patent after treatment.
