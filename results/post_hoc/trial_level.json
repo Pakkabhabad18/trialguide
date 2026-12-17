@@ -1,0 +1,304 @@
+{
+ "definition": "ruled out = score < 0 (a settled rule excludes the patient); ineligible = expert label 0 or 1; eligible = label 2",
+ "systems": {
+  "B1": {
+   "pairs": 826,
+   "eligible_pairs": 263,
+   "false_exclusion_rate": {
+    "estimate": 0.5057034220532319,
+    "low": 0.43477842809364553,
+    "high": 0.5775236264245344
+   },
+   "false_eligible_rate": {
+    "estimate": 0.24866785079928952,
+    "low": 0.20422443035174398,
+    "high": 0.29464285714285715
+   },
+   "precision_left_in": {
+    "estimate": 0.48148148148148145,
+    "low": 0.4280439310074919,
+    "high": 0.5384615384615384
+   },
+   "recall_eligible": {
+    "estimate": 0.49429657794676807
+   },
+   "left_in_share": 0.3268765133171913
+  },
+  "B6": {
+   "pairs": 826,
+   "eligible_pairs": 263,
+   "false_exclusion_rate": {
+    "estimate": 0.5399239543726235,
+    "low": 0.4758364312267658,
+    "high": 0.6045627376425855
+   },
+   "false_eligible_rate": {
+    "estimate": 0.3765541740674956,
+    "low": 0.32437275985663083,
+    "high": 0.4308843342388324
+   },
+   "precision_left_in": {
+    "estimate": 0.3633633633633634,
+    "low": 0.32812251194267517,
+    "high": 0.3985777353829597
+   },
+   "recall_eligible": {
+    "estimate": 0.4600760456273765
+   },
+   "left_in_share": 0.40314769975786924
+  },
+  "B2": {
+   "pairs": 826,
+   "eligible_pairs": 263,
+   "false_exclusion_rate": {
+    "estimate": 0.6920152091254753,
+    "low": 0.6336968375136314,
+    "high": 0.75
+   },
+   "false_eligible_rate": {
+    "estimate": 0.23978685612788633,
+    "low": 0.1968365553602812,
+    "high": 0.2862255645433097
+   },
+   "precision_left_in": {
+    "estimate": 0.375,
+    "low": 0.32019650419151324,
+    "high": 0.4302376137512638
+   },
+   "recall_eligible": {
+    "estimate": 0.3079847908745247
+   },
+   "left_in_share": 0.26150121065375304
+  },
+  "B5": {
+   "pairs": 826,
+   "eligible_pairs": 263,
+   "false_exclusion_rate": {
+    "estimate": 0.6996197718631179,
+    "low": 0.6457564575645757,
+    "high": 0.7538461538461538
+   },
+   "false_eligible_rate": {
+    "estimate": 0.23801065719360567,
+    "low": 0.19507799548791585,
+    "high": 0.2846975088967972
+   },
+   "precision_left_in": {
+    "estimate": 0.37089201877934275,
+    "low": 0.31817706352225184,
+    "high": 0.4252336448598131
+   },
+   "recall_eligible": {
+    "estimate": 0.30038022813688214
+   },
+   "left_in_share": 0.25786924939467315
+  },
+  "A1": {
+   "pairs": 826,
+   "eligible_pairs": 263,
+   "false_exclusion_rate": {
+    "estimate": 0.5437262357414449,
+    "low": 0.4794007490636704,
+    "high": 0.6085488043492534
+   },
+   "false_eligible_rate": {
+    "estimate": 0.35879218472468916,
+    "low": 0.30647915372012885,
+    "high": 0.4137323943661972
+   },
+   "precision_left_in": {
+    "estimate": 0.37267080745341613,
+    "low": 0.33544303797468356,
+    "high": 0.4100950802821394
+   },
+   "recall_eligible": {
+    "estimate": 0.45627376425855515
+   },
+   "left_in_share": 0.3898305084745763
+  },
+  "A2": {
+   "pairs": 826,
+   "eligible_pairs": 263,
+   "false_exclusion_rate": {
+    "estimate": 0.7072243346007605,
+    "low": 0.6484375,
+    "high": 0.7651515151515151
+   },
+   "false_eligible_rate": {
+    "estimate": 0.2291296625222025,
+    "low": 0.18683274021352314,
+    "high": 0.27385159010600707
+   },
+   "precision_left_in": {
+    "estimate": 0.3737864077669903,
+    "low": 0.3160377358490566,
+    "high": 0.4329896907216495
+   },
+   "recall_eligible": {
+    "estimate": 0.2927756653992395
+   },
+   "left_in_share": 0.24939467312348668
+  },
+  "A3": {
+   "pairs": 826,
+   "eligible_pairs": 263,
+   "false_exclusion_rate": {
+    "estimate": 0.6958174904942965,
+    "low": 0.63671875,
+    "high": 0.7547169811320755
+   },
+   "false_eligible_rate": {
+    "estimate": 0.23090586145648312,
+    "low": 0.18794056636090284,
+    "high": 0.2764811490125673
+   },
+   "precision_left_in": {
+    "estimate": 0.38095238095238093,
+    "low": 0.3242009132420091,
+    "high": 0.44037264965028605
+   },
+   "recall_eligible": {
+    "estimate": 0.30418250950570347
+   },
+   "left_in_share": 0.2542372881355932
+  },
+  "A5": {
+   "pairs": 826,
+   "eligible_pairs": 263,
+   "false_exclusion_rate": {
+    "estimate": 0.7034220532319392,
+    "low": 0.6433823529411765,
+    "high": 0.7642585551330798
+   },
+   "false_eligible_rate": {
+    "estimate": 0.23268206039076378,
+    "low": 0.1890434956507499,
+    "high": 0.2791519434628975
+   },
+   "precision_left_in": {
+    "estimate": 0.37320574162679426,
+    "low": 0.3155339805825243,
+    "high": 0.43243243243243246
+   },
+   "recall_eligible": {
+    "estimate": 0.2965779467680608
+   },
+   "left_in_share": 0.25302663438256656
+  },
+  "A6": {
+   "pairs": 826,
+   "eligible_pairs": 263,
+   "false_exclusion_rate": {
+    "estimate": 0.7034220532319392,
+    "low": 0.643934026499816,
+    "high": 0.7615384615384615
+   },
+   "false_eligible_rate": {
+    "estimate": 0.23090586145648312,
+    "low": 0.1886095440111937,
+    "high": 0.27598706317204297
+   },
+   "precision_left_in": {
+    "estimate": 0.375,
+    "low": 0.319047619047619,
+    "high": 0.43103448275862066
+   },
+   "recall_eligible": {
+    "estimate": 0.2965779467680608
+   },
+   "left_in_share": 0.25181598062953997
+  },
+  "B3": {
+   "pairs": 826,
+   "eligible_pairs": 263,
+   "false_exclusion_rate": {
+    "estimate": 0.7110266159695817,
+    "low": 0.6527184675332972,
+    "high": 0.767797026530525
+   },
+   "false_eligible_rate": {
+    "estimate": 0.2291296625222025,
+    "low": 0.18683274021352314,
+    "high": 0.27385159010600707
+   },
+   "precision_left_in": {
+    "estimate": 0.37073170731707317,
+    "low": 0.3131854256854257,
+    "high": 0.42995169082125606
+   },
+   "recall_eligible": {
+    "estimate": 0.2889733840304183
+   },
+   "left_in_share": 0.24818401937046006
+  },
+  "B4": {
+   "pairs": 826,
+   "eligible_pairs": 263,
+   "false_exclusion_rate": {
+    "estimate": 0.7072243346007605,
+    "low": 0.6484375,
+    "high": 0.7651515151515151
+   },
+   "false_eligible_rate": {
+    "estimate": 0.2291296625222025,
+    "low": 0.18683274021352314,
+    "high": 0.27385159010600707
+   },
+   "precision_left_in": {
+    "estimate": 0.3737864077669903,
+    "low": 0.3160377358490566,
+    "high": 0.4329896907216495
+   },
+   "recall_eligible": {
+    "estimate": 0.2927756653992395
+   },
+   "left_in_share": 0.24939467312348668
+  },
+  "B7-eq1": {
+   "pairs": 826,
+   "eligible_pairs": 263,
+   "false_exclusion_rate": {
+    "estimate": 0.7034220532319392,
+    "low": 0.6450381679389313,
+    "high": 0.7609561752988048
+   },
+   "false_eligible_rate": {
+    "estimate": 0.2291296625222025,
+    "low": 0.18683274021352314,
+    "high": 0.27385159010600707
+   },
+   "precision_left_in": {
+    "estimate": 0.37681159420289856,
+    "low": 0.319325758472403,
+    "high": 0.4360227387314712
+   },
+   "recall_eligible": {
+    "estimate": 0.2965779467680608
+   },
+   "left_in_share": 0.2506053268765133
+  },
+  "B7": {
+   "pairs": 826,
+   "eligible_pairs": 263,
+   "false_exclusion_rate": {
+    "estimate": 0.7072243346007605,
+    "low": 0.6484375,
+    "high": 0.7651515151515151
+   },
+   "false_eligible_rate": {
+    "estimate": 0.2291296625222025,
+    "low": 0.18683274021352314,
+    "high": 0.27385159010600707
+   },
+   "precision_left_in": {
+    "estimate": 0.3737864077669903,
+    "low": 0.3160377358490566,
+    "high": 0.4329896907216495
+   },
+   "recall_eligible": {
+    "estimate": 0.2927756653992395
+   },
+   "left_in_share": 0.24939467312348668
+  }
+ }
+}

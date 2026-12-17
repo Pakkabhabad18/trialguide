@@ -1,0 +1,565 @@
+{
+ "source": "Kaggle re-run of the calibration and test checks (results/resplits/), same frozen code",
+ "alphas": {
+  "0.02": {
+   "lambda_hat": "inf",
+   "certifiable": false,
+   "calibration_risk": 0.0,
+   "test": {
+    "n_patients": 26,
+    "unsettled_rules": 397,
+    "accepted_inferences": 21,
+    "harmful_inferences": 0,
+    "harmful_rate": {
+     "estimate": 0.0,
+     "low": 0.0,
+     "high": 0.0
+    },
+    "inference_coverage": {
+     "estimate": 0.05289672544080604,
+     "low": 0.027777777777777776,
+     "high": 0.08152316933638443
+    },
+    "useful_coverage": {
+     "estimate": 0.012594458438287154,
+     "low": 0.0029496356064549734,
+     "high": 0.02348993288590604
+    }
+   }
+  },
+  "0.05": {
+   "lambda_hat": 0.5621765025686553,
+   "certifiable": true,
+   "calibration_risk": 0.009647161954854263,
+   "test": {
+    "n_patients": 26,
+    "unsettled_rules": 397,
+    "accepted_inferences": 49,
+    "harmful_inferences": 13,
+    "harmful_rate": {
+     "estimate": 0.04119958014694857,
+     "low": 0.014960263907632328,
+     "high": 0.0739633431870274
+    },
+    "inference_coverage": {
+     "estimate": 0.12342569269521411,
+     "low": 0.07709831056793677,
+     "high": 0.17661744695326784
+    },
+    "useful_coverage": {
+     "estimate": 0.05037783375314862,
+     "low": 0.026548085725687197,
+     "high": 0.07978756566031729
+    }
+   }
+  },
+  "0.10": {
+   "lambda_hat": 0.5621765025686553,
+   "certifiable": true,
+   "calibration_risk": 0.009647161954854263,
+   "test": {
+    "n_patients": 26,
+    "unsettled_rules": 397,
+    "accepted_inferences": 49,
+    "harmful_inferences": 13,
+    "harmful_rate": {
+     "estimate": 0.04119958014694857,
+     "low": 0.014960263907632328,
+     "high": 0.0739633431870274
+    },
+    "inference_coverage": {
+     "estimate": 0.12342569269521411,
+     "low": 0.07709831056793677,
+     "high": 0.17661744695326784
+    },
+    "useful_coverage": {
+     "estimate": 0.05037783375314862,
+     "low": 0.026548085725687197,
+     "high": 0.07978756566031729
+    }
+   }
+  }
+ },
+ "curve_test": [
+  {
+   "lambda": 0.0,
+   "harmful_rate": 0.04322387164492428,
+   "inference_coverage": 0.1309823677581864,
+   "useful_coverage": 0.055415617128463476
+  },
+  {
+   "lambda": 0.4979566724990078,
+   "harmful_rate": 0.04322387164492428,
+   "inference_coverage": 0.1309823677581864,
+   "useful_coverage": 0.055415617128463476
+  },
+  {
+   "lambda": 0.49991889028309694,
+   "harmful_rate": 0.04119958014694857,
+   "inference_coverage": 0.12846347607052896,
+   "useful_coverage": 0.055415617128463476
+  },
+  {
+   "lambda": 0.5373763369187664,
+   "harmful_rate": 0.04119958014694857,
+   "inference_coverage": 0.12594458438287154,
+   "useful_coverage": 0.05289672544080604
+  },
+  {
+   "lambda": 0.6037485803164765,
+   "harmful_rate": 0.04119958014694857,
+   "inference_coverage": 0.12342569269521411,
+   "useful_coverage": 0.05037783375314862
+  },
+  {
+   "lambda": 0.7033046672406075,
+   "harmful_rate": 0.03936807831544674,
+   "inference_coverage": 0.12090680100755667,
+   "useful_coverage": 0.05037783375314862
+  },
+  {
+   "lambda": 0.77729988964086,
+   "harmful_rate": 0.03936807831544674,
+   "inference_coverage": 0.11838790931989925,
+   "useful_coverage": 0.04785894206549118
+  },
+  {
+   "lambda": 0.8173973799221312,
+   "harmful_rate": 0.03509457404194246,
+   "inference_coverage": 0.11586901763224182,
+   "useful_coverage": 0.04785894206549118
+  },
+  {
+   "lambda": 0.8668123662784348,
+   "harmful_rate": 0.022274061221429643,
+   "inference_coverage": 0.11335012594458438,
+   "useful_coverage": 0.04785894206549118
+  },
+  {
+   "lambda": 0.8807970468833343,
+   "harmful_rate": 0.022274061221429643,
+   "inference_coverage": 0.11083123425692695,
+   "useful_coverage": 0.04534005037783375
+  },
+  {
+   "lambda": 0.9042708499125907,
+   "harmful_rate": 0.022274061221429643,
+   "inference_coverage": 0.10831234256926953,
+   "useful_coverage": 0.042821158690176324
+  },
+  {
+   "lambda": 0.9317012720279966,
+   "harmful_rate": 0.022274061221429643,
+   "inference_coverage": 0.10579345088161209,
+   "useful_coverage": 0.04030226700251889
+  },
+  {
+   "lambda": 0.9473482780406158,
+   "harmful_rate": 0.022274061221429643,
+   "inference_coverage": 0.10327455919395466,
+   "useful_coverage": 0.037783375314861464
+  },
+  {
+   "lambda": 0.9591650103352424,
+   "harmful_rate": 0.020249769723453933,
+   "inference_coverage": 0.10075566750629723,
+   "useful_coverage": 0.037783375314861464
+  },
+  {
+   "lambda": 0.9608667258507224,
+   "harmful_rate": 0.020249769723453933,
+   "inference_coverage": 0.0982367758186398,
+   "useful_coverage": 0.03526448362720403
+  },
+  {
+   "lambda": 0.9769781580839674,
+   "harmful_rate": 0.018418267891952105,
+   "inference_coverage": 0.09571788413098237,
+   "useful_coverage": 0.03526448362720403
+  },
+  {
+   "lambda": 0.9887572942181573,
+   "harmful_rate": 0.018418267891952105,
+   "inference_coverage": 0.09319899244332494,
+   "useful_coverage": 0.0327455919395466
+  },
+  {
+   "lambda": 0.9936065036363003,
+   "harmful_rate": 0.015671015144699357,
+   "inference_coverage": 0.0906801007556675,
+   "useful_coverage": 0.0327455919395466
+  },
+  {
+   "lambda": 0.99472223572068,
+   "harmful_rate": 0.014132553606237818,
+   "inference_coverage": 0.08816120906801007,
+   "useful_coverage": 0.0327455919395466
+  },
+  {
+   "lambda": 0.9947799187523881,
+   "harmful_rate": 0.012108262108262106,
+   "inference_coverage": 0.08312342569269521,
+   "useful_coverage": 0.030226700251889168
+  },
+  {
+   "lambda": 0.9984987894978749,
+   "harmful_rate": 0.009971509971509971,
+   "inference_coverage": 0.07808564231738035,
+   "useful_coverage": 0.027707808564231738
+  },
+  {
+   "lambda": 0.9995231323262103,
+   "harmful_rate": 0.009971509971509971,
+   "inference_coverage": 0.07556675062972293,
+   "useful_coverage": 0.02518891687657431
+  },
+  {
+   "lambda": 0.9996646575567589,
+   "harmful_rate": 0.007834757834757834,
+   "inference_coverage": 0.07304785894206549,
+   "useful_coverage": 0.02518891687657431
+  },
+  {
+   "lambda": 0.999876633606226,
+   "harmful_rate": 0.007834757834757834,
+   "inference_coverage": 0.07052896725440806,
+   "useful_coverage": 0.022670025188916875
+  },
+  {
+   "lambda": 0.9998935564629391,
+   "harmful_rate": 0.005698005698005697,
+   "inference_coverage": 0.06801007556675064,
+   "useful_coverage": 0.022670025188916875
+  },
+  {
+   "lambda": 0.9999724634116024,
+   "harmful_rate": 0.004273504273504273,
+   "inference_coverage": 0.0654911838790932,
+   "useful_coverage": 0.022670025188916875
+  },
+  {
+   "lambda": 0.9999898673126559,
+   "harmful_rate": 0.004273504273504273,
+   "inference_coverage": 0.06297229219143577,
+   "useful_coverage": 0.020151133501259445
+  },
+  {
+   "lambda": 0.9999971389852362,
+   "harmful_rate": 0.004273504273504273,
+   "inference_coverage": 0.060453400503778336,
+   "useful_coverage": 0.017632241813602016
+  },
+  {
+   "lambda": 0.9999977350285647,
+   "harmful_rate": 0.0,
+   "inference_coverage": 0.05793450881612091,
+   "useful_coverage": 0.017632241813602016
+  },
+  {
+   "lambda": 0.9999995231630692,
+   "harmful_rate": 0.0,
+   "inference_coverage": 0.055415617128463476,
+   "useful_coverage": 0.015113350125944584
+  },
+  {
+   "lambda": "inf",
+   "harmful_rate": 0.0,
+   "inference_coverage": 0.05289672544080604,
+   "useful_coverage": 0.012594458438287154
+  }
+ ],
+ "calibration_error": {
+  "calibration": {
+   "rules": 501,
+   "agreement": 0.3872255489021956,
+   "mean_confidence": 0.8602257318790641,
+   "ece": 0.49457850770947676,
+   "decided_rules": 171,
+   "accuracy_of_decided": 0.5672514619883041,
+   "ece_decided": 0.3441483279443064,
+   "bins": [
+    {
+     "bin": [
+      0.0,
+      0.1
+     ],
+     "rules": 10,
+     "mean_confidence": 0.0,
+     "agreement": 0.4
+    },
+    {
+     "bin": [
+      0.3,
+      0.4
+     ],
+     "rules": 1,
+     "mean_confidence": 0.35986732284013245,
+     "agreement": 0.0
+    },
+    {
+     "bin": [
+      0.4,
+      0.5
+     ],
+     "rules": 18,
+     "mean_confidence": 0.47747942524898,
+     "agreement": 0.5555555555555556
+    },
+    {
+     "bin": [
+      0.5,
+      0.6
+     ],
+     "rules": 25,
+     "mean_confidence": 0.5578605643979183,
+     "agreement": 0.4
+    },
+    {
+     "bin": [
+      0.6,
+      0.7
+     ],
+     "rules": 36,
+     "mean_confidence": 0.6486097233421733,
+     "agreement": 0.2777777777777778
+    },
+    {
+     "bin": [
+      0.7,
+      0.8
+     ],
+     "rules": 40,
+     "mean_confidence": 0.7475282687847663,
+     "agreement": 0.425
+    },
+    {
+     "bin": [
+      0.8,
+      0.9
+     ],
+     "rules": 64,
+     "mean_confidence": 0.8541113265454622,
+     "agreement": 0.34375
+    },
+    {
+     "bin": [
+      0.9,
+      1.0
+     ],
+     "rules": 307,
+     "mean_confidence": 0.9777129475359053,
+     "agreement": 0.3941368078175896
+    }
+   ],
+   "bins_decided": [
+    {
+     "bin": [
+      0.4,
+      0.5
+     ],
+     "rules": 2,
+     "mean_confidence": 0.45290456004031987,
+     "agreement": 0.5
+    },
+    {
+     "bin": [
+      0.5,
+      0.6
+     ],
+     "rules": 9,
+     "mean_confidence": 0.550112692894807,
+     "agreement": 0.5555555555555556
+    },
+    {
+     "bin": [
+      0.6,
+      0.7
+     ],
+     "rules": 9,
+     "mean_confidence": 0.6522726455073415,
+     "agreement": 0.4444444444444444
+    },
+    {
+     "bin": [
+      0.7,
+      0.8
+     ],
+     "rules": 10,
+     "mean_confidence": 0.7620333538470243,
+     "agreement": 0.5
+    },
+    {
+     "bin": [
+      0.8,
+      0.9
+     ],
+     "rules": 21,
+     "mean_confidence": 0.8643113287747242,
+     "agreement": 0.38095238095238093
+    },
+    {
+     "bin": [
+      0.9,
+      1.0
+     ],
+     "rules": 120,
+     "mean_confidence": 0.9838738515192065,
+     "agreement": 0.6166666666666667
+    }
+   ]
+  },
+  "test": {
+   "rules": 496,
+   "agreement": 0.3548387096774194,
+   "mean_confidence": 0.8586322267059285,
+   "ece": 0.5118580331575415,
+   "decided_rules": 151,
+   "accuracy_of_decided": 0.5298013245033113,
+   "ece_decided": 0.37279988244333806,
+   "bins": [
+    {
+     "bin": [
+      0.0,
+      0.1
+     ],
+     "rules": 6,
+     "mean_confidence": 0.0,
+     "agreement": 0.3333333333333333
+    },
+    {
+     "bin": [
+      0.3,
+      0.4
+     ],
+     "rules": 1,
+     "mean_confidence": 0.38365166139520523,
+     "agreement": 0.0
+    },
+    {
+     "bin": [
+      0.4,
+      0.5
+     ],
+     "rules": 11,
+     "mean_confidence": 0.4731919100673119,
+     "agreement": 0.36363636363636365
+    },
+    {
+     "bin": [
+      0.5,
+      0.6
+     ],
+     "rules": 28,
+     "mean_confidence": 0.549217102575898,
+     "agreement": 0.42857142857142855
+    },
+    {
+     "bin": [
+      0.6,
+      0.7
+     ],
+     "rules": 49,
+     "mean_confidence": 0.6431041469711182,
+     "agreement": 0.24489795918367346
+    },
+    {
+     "bin": [
+      0.7,
+      0.8
+     ],
+     "rules": 38,
+     "mean_confidence": 0.7535991196215538,
+     "agreement": 0.2631578947368421
+    },
+    {
+     "bin": [
+      0.8,
+      0.9
+     ],
+     "rules": 76,
+     "mean_confidence": 0.8471820640805675,
+     "agreement": 0.3815789473684211
+    },
+    {
+     "bin": [
+      0.9,
+      1.0
+     ],
+     "rules": 287,
+     "mean_confidence": 0.976933924336421,
+     "agreement": 0.37282229965156793
+    }
+   ],
+   "bins_decided": [
+    {
+     "bin": [
+      0.4,
+      0.5
+     ],
+     "rules": 2,
+     "mean_confidence": 0.4989377813910524,
+     "agreement": 0.5
+    },
+    {
+     "bin": [
+      0.5,
+      0.6
+     ],
+     "rules": 5,
+     "mean_confidence": 0.5413028256874004,
+     "agreement": 0.6
+    },
+    {
+     "bin": [
+      0.6,
+      0.7
+     ],
+     "rules": 9,
+     "mean_confidence": 0.6395372114103293,
+     "agreement": 0.4444444444444444
+    },
+    {
+     "bin": [
+      0.7,
+      0.8
+     ],
+     "rules": 12,
+     "mean_confidence": 0.7600767738523135,
+     "agreement": 0.5
+    },
+    {
+     "bin": [
+      0.8,
+      0.9
+     ],
+     "rules": 25,
+     "mean_confidence": 0.8515857493112492,
+     "agreement": 0.52
+    },
+    {
+     "bin": [
+      0.9,
+      1.0
+     ],
+     "rules": 98,
+     "mean_confidence": 0.9778650205965429,
+     "agreement": 0.5408163265306123
+    }
+   ]
+  }
+ },
+ "cluster_lambda_hat": {
+  "0.02": {
+   "lambda_hat": "inf",
+   "certifiable": false
+  },
+  "0.05": {
+   "lambda_hat": 0.7660011405599875,
+   "certifiable": true
+  },
+  "0.10": {
+   "lambda_hat": 0.5621765025686553,
+   "certifiable": true
+  }
+ }
+}
